@@ -128,7 +128,7 @@ footer { color: #888; font-size: 14px; }
 .providers { columns: 3 180px; column-gap: 24px; padding-left: 0; list-style: none; }
 .providers li { break-inside: avoid; margin: 2px 0; }
 .downloads { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 20px 0 24px; }
-.downloads a {
+.downloads a, #win-warn-dialog .ok {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -139,7 +139,16 @@ footer { color: #888; font-size: 14px; }
   border-radius: 6px;
   font-weight: 500;
 }
-.downloads a:hover { background: #006bc4; }
+.downloads a:hover, #win-warn-dialog .ok:hover { background: #006bc4; }
+
+/* The quiet "Windows installer shows a warning?" link under the download buttons and the dialog it opens. */
+.win-warn { display: block; margin: -16px 0 0; padding: 0; border: 0; background: none; font: inherit; font-size: 15px; color: #888; cursor: pointer; }
+.win-warn:hover { text-decoration: underline; }
+#win-warn-dialog { max-width: 400px; padding: 20px; border: 0; border-radius: 6px; background: #fff; box-shadow: 0 4px 16px rgba(0, 0, 0, .15); }
+#win-warn-dialog::backdrop { background: rgba(0, 0, 0, .3); }
+#win-warn-dialog p { margin: 0 0 10px; }
+#win-warn-dialog form { margin-top: 20px; text-align: right; }
+#win-warn-dialog .ok { border: 0; font-size: inherit; font-family: inherit; cursor: pointer; }
 .downloads svg { height: 16px; width: auto; flex: none; fill: currentColor; }
 
 /* disclaimer.html */
