@@ -119,12 +119,17 @@ SCRIPT = """  <script>
 
 
 def asset(name):
-    """The address of a file of the site with its content's hash, so a changed file is never taken from a cache."""
-    digest = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:10]
+    """The address of a file of the site with its content's hash, so a changed file is never taken from a cache.
+    Line ends count as "\n": Windows checks text out with "\r\n", GitHub (and so the site) with "\n", and both must
+    stamp the same hash. Pictures are hashed as they are."""
+    data = (ROOT / name).read_bytes()
+    if name.endswith((".css", ".js")):
+        data = data.replace(b"\r\n", b"\n")
+    digest = hashlib.sha256(data).hexdigest()[:10]
     return f"/{name}?v={digest}"
 
 
-STYLE_LINK = re.compile(r'<link rel="stylesheet" href="/?style\.css(\?v=\w+)?" />')
+STYLE_LINK = re.compile(r'<link\s+rel="stylesheet"\s+href="/?style\.css(\?v=\w+)?"\s*/>')  # an editor may wrap it
 STAMPED = ["ccv4.html", "chat-turn-budget-calculator.html", "disclaimer.html", "where-to-find-characters.html",
            "roleplay-models.html", "all-features.html"]
 
@@ -152,7 +157,7 @@ def article_schema(name):
     return article(name, html.unescape(title), html.unescape(" ".join(description.split())), ARTICLES[name])
 
 
-LD_BLOCK = re.compile(r'  <script type="application/ld\+json">.*?</script>\n', re.S)
+LD_BLOCK = re.compile(r'[ \t]*<script\s+type="application/ld\+json">.*?</script>\r?\n', re.S)  # an editor may wrap it
 
 
 def stamp_pages():
