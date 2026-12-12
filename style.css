@@ -68,6 +68,7 @@ h1 a { display: inline-flex; align-items: center; gap: 14px; color: inherit; tex
 h1 img { width: 44px; height: auto; display: block; position: relative; top: 3px; }
 
 h2 { margin-top: 40px; font-size: 20px; }
+h3 { margin: 28px 0 6px; font-size: 18px; }
 ul { padding-left: 20px; }
 li { margin: 4px 0; }
 dt { margin-top: 14px; font-weight: 600; }
@@ -125,7 +126,9 @@ footer { color: #888; font-size: 14px; }
 .shots.single .shots-prev, .shots.single .shots-next, .shots.single .shots-dots { display: none; }
 
 /* providers.html */
-.providers { columns: 3 180px; column-gap: 24px; padding-left: 0; list-style: none; }
+/* a list without markers or indent: the providers, and a page's contents */
+.providers, nav ol { list-style: none; padding-left: 0; }
+.providers { columns: 3 180px; column-gap: 24px; }
 .providers li { break-inside: avoid; margin: 2px 0; }
 .downloads { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 20px 0 24px; }
 .downloads a, #win-warn-dialog .ok {
@@ -278,3 +281,8 @@ footer { color: #888; font-size: 14px; }
 @media (max-width: 480px) {
   .ranking th, .ranking td { padding: 8px 4px; font-size: 14px; }
 }
+
+/* card-writing-guide.html: the contents' chapter numbers are in their text, so no list marker; a chapter's rules
+   indented, unnumbered */
+nav ol ol { padding-left: 20px; margin: 2px 0 10px; font-size: 15px; }
+.rule p { margin: 6px 0; }

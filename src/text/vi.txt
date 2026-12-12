@@ -44,6 +44,8 @@ cards_p = Cardwave nhập thẻ PNG của SillyTavern và thẻ CCV4. Ứng dụ
 guides_h = Hướng dẫn và công cụ
 g_where = <a href="{where}">Nơi tìm nhân vật</a>
 g_where_d = Các trang chia sẻ thẻ để tải về.
+g_guide = <a href="{guide}">Cách viết thẻ nhân vật</a>
+g_guide_d = Điều gì làm nên một thẻ tốt, từng trường một.
 g_roleplay = <a href="{roleplay}">Mô hình nhập vai phổ biến</a>
 g_roleplay_d = Các mô hình hàng đầu, kèm giá, cập nhật hằng ngày.
 g_costs = <a href="{calculator}">Công cụ tính ngân sách lượt trò chuyện</a>

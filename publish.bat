@@ -2,7 +2,9 @@
 rem Double-click to publish the landing site to cardwave.cc:
 rem  1. fetches GitHub's main; the daily job (roleplay-models.yml) commits there, so newer commits are normal: they are
 rem     listed and taken only after a yes (your work rebased on top of them), else nothing changes;
-rem  2. builds the site (python build.py), so the language pages, stamped pages and sitemap match the edits;
+rem  2. builds the site (python build.py), so the language pages, stamped pages and sitemap match the edits; after an
+rem     edit of the card writing guide, run cardwave-next's `python tools/card_guide.py landing <this folder>` first,
+rem     which writes src\card-writing-guide.html, the page's text;
 rem  3. commits every change (new files only after a yes: the whole folder is public) and pushes main, after which
 rem     GitHub Pages deploys it. A push refused because the daily job committed meanwhile starts over, at most 3 times.
 setlocal

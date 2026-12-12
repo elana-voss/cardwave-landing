@@ -44,6 +44,8 @@ cards_p = Cardwave mengimpor kartu PNG SillyTavern dan kartu CCV4. Kartu dapat d
 guides_h = Panduan dan alat
 g_where = <a href="{where}">Tempat menemukan karakter</a>
 g_where_d = Situs yang menyediakan kartu untuk diunduh.
+g_guide = <a href="{guide}">Cara menulis kartu karakter</a>
+g_guide_d = Apa yang membuat kartu enak dimainkan, kolom demi kolom.
 g_roleplay = <a href="{roleplay}">Model roleplay populer</a>
 g_roleplay_d = Model teratas, dengan harga, diperbarui setiap hari.
 g_costs = <a href="{calculator}">Kalkulator anggaran giliran obrolan</a>

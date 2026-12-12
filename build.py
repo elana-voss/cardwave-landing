@@ -5,8 +5,8 @@ wrote (GitHub Pages serves the files as they are). Standard library only.
 
 - src/index.template.html: the page. `{{key}}` is a text of the language's file; `{{@name}}` is filled in here
   (the language row, the hreflang alternates, the picture box, the page's own address and language).
-- src/text/<code>.txt: one language's texts, a line `key = value` each; inline HTML is allowed, and `{where}`, `{features}`,
-  `{calculator}`, `{ccv4}`, `{disclaimer}`, `{providers}` and `{issues}` become their links. en.txt is the golden file: every
+- src/text/<code>.txt: one language's texts, a line `key = value` each; inline HTML is allowed, and `{where}`, `{guide}`,
+  `{features}`, `{calculator}`, `{ccv4}`, `{disclaimer}`, `{providers}`, `{roleplay}` and `{issues}` become their links. en.txt is the golden file: every
   other language is translated from it, and the build stops when a file lacks one of its keys or has one more.
 - Writes index.html (English) and <code>/index.html for every other language, each page's links absolute
   ("/style.css"), so the pages work only served from the site's root (GitHub Pages, or `python -m http.server`).
@@ -19,6 +19,10 @@ wrote (GitHub Pages serves the files as they are). Standard library only.
   else that commit's day. `python build.py sitemap` writes only the sitemap (the daily job, after renewing a page).
 - Writes providers.html (English only) from src/providers.json, which cardwave-next's tools/provider_page.py
   writes from the app's own provider list: the online services in columns, the local servers apart.
+- Writes card-writing-guide.html (English only) from src/card-writing-guide.html, the guide's body that cardwave-next's
+  `tools/card_guide.py landing <this folder>` writes (run it after a guide edit, before publishing), in the site's
+  head, header (with the articles' Discord and GitHub links) and footer, with its Article data; a missing fragment
+  stops the build before any page is written.
 - The other English-only pages (ccv4, calculator, disclaimer, where to find characters, all features) are not written here; their
   stylesheet link, and roleplay-models.html's, is renewed here (stamp_pages).
 - style.css and the pictures are linked as `/<path>?v=<hash of the file>` (asset()): a browser holding an older copy
@@ -61,6 +65,7 @@ OTHER_PAGES = [
     ("roleplay-models.html", "daily", "0.7"),
     ("ccv4.html", "monthly", "0.7"),
     ("where-to-find-characters.html", "monthly", "0.7"),
+    ("card-writing-guide.html", "monthly", "0.7"),
     ("all-features.html", "monthly", "0.7"),
     ("chat-turn-budget-calculator.html", "monthly", "0.7"),
     ("disclaimer.html", "yearly", "0.3"),
@@ -70,6 +75,7 @@ SLIDES = ["chat", "library", "card", "companion", "lorebook", "chat-dark", "chat
 
 LINKS = {
     "where": "/where-to-find-characters.html",
+    "guide": "/card-writing-guide.html",
     "features": "/all-features.html",
     "calculator": "/chat-turn-budget-calculator.html",
     "ccv4": "/ccv4.html",
@@ -84,7 +90,8 @@ ORGANIZATION = {"@type": "Organization", "@id": SITE + "/#organization", "name":
                 "logo": SITE + "/logo_icon.png", "sameAs": [REPO, "https://discord.gg/C62KZVg6J"]}
 
 # The hand-written articles and the day each was first published.
-ARTICLES = {"ccv4.html": "2026-07-11", "where-to-find-characters.html": "2026-07-01"}
+ARTICLES = {"ccv4.html": "2026-07-11", "where-to-find-characters.html": "2026-07-01",
+            "card-writing-guide.html": "2026-12-11"}
 
 ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{}" /></svg>'
 LEFT, RIGHT = "M15 5l-7 7 7 7", "M9 5l7 7-7 7"
@@ -277,7 +284,9 @@ def render(template, code, hl, locale, texts):
     return out.replace("  <h2></h2>\n  <p></p>\n\n", "")
 
 
-PROVIDERS_HEAD = """<!doctype html>
+# The head and header, and the footer, of the pages written here but the home pages; `schema` (with its line end),
+# and `social` (the header's Discord and GitHub links, SOCIAL, the guide's page only) may be empty.
+PAGE_HEAD = """<!doctype html>
 <html lang="en">
 
 <head>
@@ -296,18 +305,39 @@ PROVIDERS_HEAD = """<!doctype html>
   <meta property="og:image:height" content="900" />
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{title}" />
+  <meta name="twitter:description" content="{description}" />
+  <meta name="twitter:image" content="https://cardwave.cc/landing_desktop.jpg" />
   <link rel="icon" href="/logo_icon.png" />
   <link rel="preload" href="/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="{style}" />
   <script src="https://analytics.ahrefs.com/analytics.js" data-key="Vyii1vivGp5eoVeTLVRAwA" async></script>
-</head>
+{schema}</head>
 
 <body>
 
   <header>
     <h1><a href="/"><img src="/logo_icon.png" alt="" /> Cardwave</a></h1>
-  </header>
+{social}  </header>
 """
+# The article pages' Discord and GitHub links (as where-to-find-characters.html's), for PAGE_HEAD's `social`.
+SOCIAL = '''    <span class="social">
+      <a class="gh" href="https://discord.gg/C62KZVg6J" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.028C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.873-1.295 1.226-1.994a.076.076 0 0 0-.042-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029ZM8.02 15.331c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.332-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.332-.946 2.418-2.157 2.418Z" />
+        </svg>
+      </a>
+      <a class="gh" href="https://github.com/elana-voss/cardwave" target="_blank" rel="noopener noreferrer"
+        aria-label="GitHub">
+        <svg width="28" height="28" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path
+            d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+        </svg>
+      </a>
+    </span>
+'''
+PAGE_FOOT = '  <hr />\n  <footer>Cardwave © 2026. <a href="/">Home</a></footer>\n\n</body>\n\n</html>\n'
 
 
 def providers_page():
@@ -327,8 +357,8 @@ def providers_page():
     description = (f"The {len(online)} AI services Cardwave knows by their API key, from OpenAI, Anthropic and Google "
                    "to OpenRouter, and the local servers it works with.")
     return "\n".join([
-        PROVIDERS_HEAD.format(title=title, description=description, url=SITE + "/providers.html",
-                              style=asset("style.css")),
+        PAGE_HEAD.format(title=title, description=description, url=SITE + "/providers.html",
+                         style=asset("style.css"), schema="", social=""),
         f'  <p class="page-title"><strong>{title}</strong></p>',
         f"  <p>Paste an API key from any of these {len(online)} services and Cardwave knows whose it is. "
         "Any other OpenAI-compatible server works too, by its address.</p>",
@@ -342,14 +372,27 @@ def providers_page():
         *[item(p) for p in local],
         "  </ul>",
         "",
-        "  <hr />",
-        '  <footer>Cardwave © 2026. <a href="/">Home</a></footer>',
-        "",
-        "</body>",
-        "",
-        "</html>",
-        "",
+        PAGE_FOOT,
     ])
+
+
+GUIDE = "card-writing-guide.html"
+
+
+def guide_page():
+    """card-writing-guide.html: the fragment cardwave-next's guide tool writes into src/, in the site's head, header
+    and footer."""
+    source = ROOT / "src" / GUIDE
+    if not source.is_file():
+        sys.exit(f"src/{GUIDE}: missing; the guide's tool writes it (card_guide.py landing)")
+    title = "How to write a character card"
+    description = ("How to write a character card for AI roleplay: its fields, the character's voice, the first "
+                   "message, examples and length, rule by rule.")
+    schema = article(GUIDE, title, description, ARTICLES[GUIDE]) + "\n"
+    head = PAGE_HEAD.format(title=title, description=description, url=f"{SITE}/{GUIDE}", style=asset("style.css"),
+                            schema=schema, social=SOCIAL)
+    body = source.read_text(encoding="utf-8")  # text mode reads a Windows checkout's line ends as "\n"
+    return f"{head}\n{body}\n{PAGE_FOOT}"
 
 
 def lastmod(name):
@@ -375,6 +418,7 @@ def main():
     if sys.argv[1:] == ["sitemap"]:
         (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8", newline="\n")
         return
+    guide = guide_page()  # first: a missing fragment stops the build before any page is written
     template = (ROOT / "src" / "index.template.html").read_text(encoding="utf-8")
     all_texts = {code: read_texts(code) for code, _, _, _ in LANGS}
     check_keys(all_texts)
@@ -383,9 +427,10 @@ def main():
         target.parent.mkdir(exist_ok=True)
         target.write_text(render(template, code, hl, locale, all_texts[code]), encoding="utf-8", newline="\n")
     (ROOT / "providers.html").write_text(providers_page(), encoding="utf-8", newline="\n")
+    (ROOT / GUIDE).write_text(guide, encoding="utf-8", newline="\n")
     (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8", newline="\n")
     stamp_pages()
-    print(f"wrote {len(LANGS)} pages, providers.html and sitemap.xml")
+    print(f"wrote {len(LANGS)} pages, providers.html, {GUIDE} and sitemap.xml")
 
 
 if __name__ == "__main__":

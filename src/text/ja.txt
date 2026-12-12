@@ -44,6 +44,8 @@ cards_p = CardwaveはSillyTavernのPNGカードとCCV4カードを読み込め�
 guides_h = ガイドとツール
 g_where = <a href="{where}">キャラクターの見つけ方</a>
 g_where_d = ダウンロードできるカードを公開しているサイト。
+g_guide = <a href="{guide}">キャラクターカードの書き方</a>
+g_guide_d = うまく動くカードの条件を、項目ごとに。
 g_roleplay = <a href="{roleplay}">ロールプレイで人気のモデル</a>
 g_roleplay_d = 上位のモデルを価格付きで、毎日更新。
 g_costs = <a href="{calculator}">チャットターン予算計算機</a>

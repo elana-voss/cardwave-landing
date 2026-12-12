@@ -44,6 +44,8 @@ cards_p = Cardwave 可匯入 SillyTavern PNG 角色卡和 CCV4 角色卡。角�
 guides_h = 指南與工具
 g_where = <a href="{where}">去哪裡找角色</a>
 g_where_d = 提供角色卡下載的網站。
+g_guide = <a href="{guide}">如何寫角色卡</a>
+g_guide_d = 好角色卡的要點，逐個欄位講解。
 g_roleplay = <a href="{roleplay}">熱門角色扮演模型</a>
 g_roleplay_d = 排名靠前的模型及價格，每日更新。
 g_costs = <a href="{calculator}">聊天輪次預算計算機</a>

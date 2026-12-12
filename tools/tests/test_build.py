@@ -1,4 +1,5 @@
-"""Tests of build.py: the language pages it writes, their structured data and the sitemap.
+"""Tests of build.py: the language pages it writes, their structured data, the sitemap and the guide's page (that one
+on a fixture folder, never the site's own files).
 
     python -m unittest discover -s tools/tests
 """
@@ -7,7 +8,10 @@ import json
 import os
 import re
 import sys
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
@@ -49,6 +53,52 @@ class Build(unittest.TestCase):
         finally:
             build.lastmod = original
         self.assertEqual(sitemap.count("<lastmod>2026-11-13</lastmod>"), sitemap.count("<url>"))
+
+
+class GuidePage(unittest.TestCase):
+    """build.guide_page() on a fixture site: style.css and, unless a test removes it, src/card-writing-guide.html."""
+
+    def setUp(self):
+        self.folder = tempfile.TemporaryDirectory()
+        root = Path(self.folder.name)
+        (root / "src").mkdir()
+        (root / "style.css").write_text("body { margin: 0; }\n", encoding="utf-8")
+        self.fragment = root / "src" / "card-writing-guide.html"
+        self.fragment.write_bytes(b'  <p class="page-title"><strong>Writing character cards</strong></p>\n  <h2>1. First</h2>\n')
+        self.original, build.ROOT = build.ROOT, root
+
+    def tearDown(self):
+        build.ROOT = self.original
+        self.folder.cleanup()
+
+    def test_the_fragment_gets_the_sites_head_header_footer_and_article_data(self):
+        text = build.guide_page()
+        self.assertIn("<title>How to write a character card</title>", text)
+        self.assertIn('<link rel="canonical" href="https://cardwave.cc/card-writing-guide.html" />', text)
+        self.assertIn('\n<body>\n', text)
+        self.assertIn('  <meta name="twitter:title" content="How to write a character card" />\n'
+                      '  <meta name="twitter:description" content="How to write a character card for AI roleplay', text)
+        self.assertIn('<meta name="twitter:image" content="https://cardwave.cc/landing_desktop.jpg" />', text)
+        self.assertIn('<header>\n    <h1><a href="/"><img src="/logo_icon.png" alt="" /> Cardwave</a></h1>\n'
+                      + build.SOCIAL + '  </header>\n\n  <p class="page-title"><strong>Writing character cards</strong></p>\n  <h2>1. First</h2>\n\n  <hr />', text)
+        self.assertTrue(text.endswith('<footer>Cardwave © 2026. <a href="/">Home</a></footer>\n\n</body>\n\n</html>\n'))
+        [data] = structured(text)
+        self.assertEqual((data["@type"], data["headline"], data["datePublished"]),
+                         ("Article", "How to write a character card", build.ARTICLES["card-writing-guide.html"]))
+
+    def test_every_run_and_either_line_end_give_the_same_bytes(self):
+        first = build.guide_page()
+        self.assertEqual(build.guide_page(), first)
+        self.fragment.write_bytes(self.fragment.read_bytes().replace(b"\n", b"\r\n"))
+        self.assertEqual(build.guide_page(), first)
+
+    def test_a_missing_fragment_stops_the_build_naming_it_before_any_page_is_written(self):
+        self.fragment.unlink()
+        before = sorted(p.name for p in build.ROOT.rglob("*"))
+        with mock.patch.object(sys, "argv", ["build.py"]), self.assertRaises(SystemExit) as stop:
+            build.main()
+        self.assertIn("src/card-writing-guide.html", str(stop.exception.code))
+        self.assertEqual(sorted(p.name for p in build.ROOT.rglob("*")), before)
 
 
 if __name__ == "__main__":

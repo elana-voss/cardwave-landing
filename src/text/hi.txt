@@ -44,6 +44,8 @@ cards_p = Cardwave SillyTavern PNG कार्ड्स और CCV4 कार�
 guides_h = गाइड और टूल्स
 g_where = <a href="{where}">कैरेक्टर कहाँ मिलेंगे</a>
 g_where_d = वे साइटें जहाँ डाउनलोड के लिए कार्ड्स मिलते हैं।
+g_guide = <a href="{guide}">कैरेक्टर कार्ड कैसे लिखें</a>
+g_guide_d = कार्ड को खेलने में अच्छा क्या बनाता है, फ़ील्ड दर फ़ील्ड।
 g_roleplay = <a href="{roleplay}">रोलप्ले के लोकप्रिय मॉडल</a>
 g_roleplay_d = सबसे लोकप्रिय मॉडल, कीमतों के साथ, रोज़ अपडेट होते हैं।
 g_costs = <a href="{calculator}">चैट टर्न बजट कैलकुलेटर</a>

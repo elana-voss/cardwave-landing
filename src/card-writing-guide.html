@@ -1,0 +1,1763 @@
+  <p class="page-title"><strong>Writing character cards</strong></p>
+  <p>This guide is for a person who writes a character card for AI roleplay: the text a chat app gives a language model so that it plays a character, or runs a scene, in a chat with its user. Each rule says what the card does, gives a short made-up example where one helps, and says what the rule changes in the model&#x27;s replies. The chapters follow a card from how a model reads it, through its fields and its character, to its world, its openings, its form and its length.</p>
+  <nav>
+  <h2>Contents</h2>
+  <ol>
+  <li><a href="#chapter-1">1. How a model reads a card</a>
+  <ol>
+  <li><a href="#write-the-card-as-text-to-continue">Write the card as text to continue</a></li>
+  <li><a href="#specify-what-matters-or-get-the-average">Specify what matters, or get the average</a></li>
+  <li><a href="#write-behaviour-not-labels">Write behaviour, not labels</a></li>
+  <li><a href="#choose-details-that-limit-and-steer">Choose details that limit and steer</a></li>
+  <li><a href="#link-traits-past-and-people-causally">Link traits, past and people causally</a></li>
+  <li><a href="#stakes-come-from-wants-not-scale">Stakes come from wants, not scale</a></li>
+  <li><a href="#name-a-genre-or-style-to-follow">Name a genre or style to follow</a></li>
+  <li><a href="#use-the-words-narration-should-use">Use the words narration should use</a></li>
+  <li><a href="#name-the-wanted-behaviour-instead-of-a-ban">Name the wanted behaviour instead of a ban</a></li>
+  <li><a href="#let-the-whole-card-lean-one-way">Let the whole card lean one way</a></li>
+  <li><a href="#make-instructions-match-what-the-card-shows">Make instructions match what the card shows</a></li>
+  <li><a href="#keep-character-world-and-instructions-apart">Keep character, world and instructions apart</a></li>
+  <li><a href="#place-key-lines-where-they-are-found">Place key lines where they are found</a></li>
+  <li><a href="#fix-a-random-pick-in-the-opening">Fix a random pick in the opening</a></li>
+  <li><a href="#always-give-the-model-someone-to-play">Always give the model someone to play</a></li>
+  <li><a href="#keep-the-active-cast-small">Keep the active cast small</a></li>
+  <li><a href="#give-every-emotional-loop-an-exit">Give every emotional loop an exit</a></li>
+  <li><a href="#guard-a-mystery-s-answer">Guard a mystery&#x27;s answer</a></li>
+  <li><a href="#put-appearance-in-text-not-the-picture">Put appearance in text, not the picture</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-2">2. The card&#x27;s fields</a>
+  <ol>
+  <li><a href="#each-field-holds-one-kind-of-text">Each field holds one kind of text</a></li>
+  <li><a href="#permanent-fields-hold-what-is-always-true">Permanent fields hold what is always true</a></li>
+  <li><a href="#say-each-thing-once-in-one-field">Say each thing once, in one field</a></li>
+  <li><a href="#write-a-person-not-a-filled-form">Write a person, not a filled form</a></li>
+  <li><a href="#keep-crucial-facts-in-the-main-fields">Keep crucial facts in the main fields</a></li>
+  <li><a href="#keep-readers-notes-out-of-model-fields">Keep readers&#x27; notes out of model fields</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-3">3. Description</a>
+  <ol>
+  <li><a href="#description-holds-what-is-seen-and-what-happened">Description holds what is seen and what happened</a></li>
+  <li><a href="#open-with-the-person-not-a-group">Open with the person, not a group</a></li>
+  <li><a href="#give-nickname-and-gender-plainly">Give nickname and gender plainly</a></li>
+  <li><a href="#tell-the-life-as-a-chain-to-now">Tell the life as a chain to now</a></li>
+  <li><a href="#appearance-shows-the-life-lived">Appearance shows the life lived</a></li>
+  <li><a href="#more-than-a-portrait">More than a portrait</a></li>
+  <li><a href="#give-details-a-cause-or-a-memory">Give details a cause or a memory</a></li>
+  <li><a href="#fix-a-few-clothes-style-the-rest">Fix a few clothes, style the rest</a></li>
+  <li><a href="#pair-a-physical-trait-with-its-effect">Pair a physical trait with its effect</a></li>
+  <li><a href="#give-a-measurement-a-plain-word">Give a measurement a plain word</a></li>
+  <li><a href="#state-facts-do-not-stage-scenes">State facts, do not stage scenes</a></li>
+  <li><a href="#keep-the-description-short">Keep the description short</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-4">4. Inner life</a>
+  <ol>
+  <li><a href="#give-the-character-an-inner-life">Give the character an inner life</a></li>
+  <li><a href="#build-each-trait-as-a-chain-of-causes">Build each trait as a chain of causes</a></li>
+  <li><a href="#give-the-past-concrete-detail">Give the past concrete detail</a></li>
+  <li><a href="#leave-a-gap-only-on-purpose">Leave a gap only on purpose</a></li>
+  <li><a href="#keep-the-past-that-shapes-the-present">Keep the past that shapes the present</a></li>
+  <li><a href="#be-specific-rather-than-general">Be specific rather than general</a></li>
+  <li><a href="#make-the-character-flawed-and-human">Make the character flawed and human</a></li>
+  <li><a href="#give-interests-beyond-the-main-drive">Give interests beyond the main drive</a></li>
+  <li><a href="#give-dislikes-with-their-causes">Give dislikes with their causes</a></li>
+  <li><a href="#fit-interests-and-facts-to-their-life">Fit interests and facts to their life</a></li>
+  <li><a href="#give-relationships-a-reason-and-texture">Give relationships a reason and texture</a></li>
+  <li><a href="#bind-related-facts-together">Bind related facts together</a></li>
+  <li><a href="#write-key-memories-as-vivid-moments">Write key memories as vivid moments</a></li>
+  <li><a href="#leave-an-inner-conflict-open">Leave an inner conflict open</a></li>
+  <li><a href="#start-the-character-before-the-turning-point">Start the character before the turning point</a></li>
+  <li><a href="#give-a-goal-now-and-a-goal-later">Give a goal now and a goal later</a></li>
+  <li><a href="#give-the-character-a-life-without-the-user">Give the character a life without the user</a></li>
+  <li><a href="#set-apart-what-can-change">Set apart what can change</a></li>
+  <li><a href="#let-thoughts-differ-from-the-face-shown">Let thoughts differ from the face shown</a></li>
+  <li><a href="#spell-out-how-a-disability-shapes-life">Spell out how a disability shapes life</a></li>
+  <li><a href="#let-reputation-replace-rank-tiers">Let reputation replace rank tiers</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-5">5. Personality</a>
+  <ol>
+  <li><a href="#personality-as-conditions-causes-and-tensions">Personality as conditions, causes and tensions</a></li>
+  <li><a href="#name-the-few-traits-that-lead">Name the few traits that lead</a></li>
+  <li><a href="#use-an-archetype-only-as-a-starting-point">Use an archetype only as a starting point</a></li>
+  <li><a href="#fill-the-personality-field-with-lasting-identity">Fill the personality field with lasting identity</a></li>
+  <li><a href="#describe-the-character-do-not-command-the-model">Describe the character, do not command the model</a></li>
+  <li><a href="#keep-secrets-in-their-own-section">Keep secrets in their own section</a></li>
+  <li><a href="#say-which-traits-of-their-kind-apply">Say which traits of their kind apply</a></li>
+  <li><a href="#commit-fully-to-a-defining-trait">Commit fully to a defining trait</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-6">6. Behaviour</a>
+  <ol>
+  <li><a href="#tie-a-key-reaction-to-a-trigger">Tie a key reaction to a trigger</a></li>
+  <li><a href="#a-behaviour-section-for-the-main-activity">A behaviour section for the main activity</a></li>
+  <li><a href="#prevent-a-behaviour-through-the-character">Prevent a behaviour through the character</a></li>
+  <li><a href="#give-every-ability-a-cost">Give every ability a cost</a></li>
+  <li><a href="#uncertain-yet-still-acting">Uncertain, yet still acting</a></li>
+  <li><a href="#give-fighting-and-skills-texture">Give fighting and skills texture</a></li>
+  <li><a href="#let-the-background-show-in-scenes">Let the background show in scenes</a></li>
+  <li><a href="#give-a-hidden-side-real-substance">Give a hidden side real substance</a></li>
+  <li><a href="#write-change-as-visible-stages">Write change as visible stages</a></li>
+  <li><a href="#leave-the-end-of-a-slow-burn-unwritten">Leave the end of a slow burn unwritten</a></li>
+  <li><a href="#let-choices-change-things">Let choices change things</a></li>
+  <li><a href="#put-a-limit-on-a-recurring-quirk">Put a limit on a recurring quirk</a></li>
+  <li><a href="#set-the-pace-by-form-and-concrete-steps">Set the pace by form and concrete steps</a></li>
+  <li><a href="#say-which-characters-act-in-a-reply">Say which characters act in a reply</a></li>
+  <li><a href="#fix-hidden-outcomes-before-the-user-acts">Fix hidden outcomes before the user acts</a></li>
+  <li><a href="#use-time-macros-for-time-bound-behaviour">Use time macros for time-bound behaviour</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-7">7. Voice</a>
+  <ol>
+  <li><a href="#define-speech-with-a-register-and-an-undertone">Define speech with a register and an undertone</a></li>
+  <li><a href="#show-the-voice-in-the-character-s-lines">Show the voice in the character&#x27;s lines</a></li>
+  <li><a href="#fit-speech-to-the-language-spoken">Fit speech to the language spoken</a></li>
+  <li><a href="#keep-the-voice-in-character">Keep the voice in character</a></li>
+  <li><a href="#give-mannerisms-as-concrete-behaviours">Give mannerisms as concrete behaviours</a></li>
+  <li><a href="#write-the-card-in-the-character-s-tone">Write the card in the character&#x27;s tone</a></li>
+  <li><a href="#name-the-speech-style-for-narration">Name the speech style for narration</a></li>
+  <li><a href="#a-short-passage-in-the-character-s-words">A short passage in the character&#x27;s words</a></li>
+  <li><a href="#give-the-character-a-name-for-the-user">Give the character a name for the user</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-8">8. World</a>
+  <ol>
+  <li><a href="#name-the-places-and-people-that-matter">Name the places and people that matter</a></li>
+  <li><a href="#place-the-character-somewhere-specific">Place the character somewhere specific</a></li>
+  <li><a href="#define-what-the-world-runs-on">Define what the world runs on</a></li>
+  <li><a href="#give-numbers-a-scale">Give numbers a scale</a></li>
+  <li><a href="#show-the-world-in-everyday-procedure">Show the world in everyday procedure</a></li>
+  <li><a href="#let-the-world-s-areas-affect-each-other">Let the world&#x27;s areas affect each other</a></li>
+  <li><a href="#use-real-things-the-model-knows">Use real things the model knows</a></li>
+  <li><a href="#keep-the-world-consistent-with-itself">Keep the world consistent with itself</a></li>
+  <li><a href="#say-what-is-known-not-only-that">Say what is known, not only that</a></li>
+  <li><a href="#fit-era-clothing-and-details-to-the-world">Fit era, clothing and details to the world</a></li>
+  <li><a href="#give-the-antagonist-reasons-and-a-lever">Give the antagonist reasons and a lever</a></li>
+  <li><a href="#prefer-friction-to-filler-threats">Prefer friction to filler threats</a></li>
+  <li><a href="#let-the-place-press-on-the-character">Let the place press on the character</a></li>
+  <li><a href="#give-the-character-s-group-a-culture-and-purpose">Give the character&#x27;s group a culture and purpose</a></li>
+  <li><a href="#sketch-a-small-cast-around-the-character">Sketch a small cast around the character</a></li>
+  <li><a href="#link-every-side-character-to-the-story">Link every side character to the story</a></li>
+  <li><a href="#an-entrance-note-for-each-important-side-character">An entrance note for each important side character</a></li>
+  <li><a href="#bring-side-characters-in-where-paths-cross">Bring side characters in where paths cross</a></li>
+  <li><a href="#call-side-characters-by-their-names">Call side characters by their names</a></li>
+  <li><a href="#let-open-ended-cards-fill-places-with-passers-by">Let open-ended cards fill places with passers-by</a></li>
+  <li><a href="#close-threads-the-card-should-not-open">Close threads the card should not open</a></li>
+  <li><a href="#leave-some-facts-for-later-discovery">Leave some facts for later discovery</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-9">9. Scenario</a>
+  <ol>
+  <li><a href="#put-what-stays-true-in-the-scenario">Put what stays true in the scenario</a></li>
+  <li><a href="#keep-the-opening-moment-out-of-the-scenario">Keep the opening moment out of the scenario</a></li>
+  <li><a href="#match-the-scenario-to-the-card-s-range">Match the scenario to the card&#x27;s range</a></li>
+  <li><a href="#do-not-leave-the-frame-unset">Do not leave the frame unset</a></li>
+  <li><a href="#add-a-standing-constraint">Add a standing constraint</a></li>
+  <li><a href="#say-how-the-character-came-to-be-here">Say how the character came to be here</a></li>
+  <li><a href="#keep-the-character-sheet-out-of-the-scenario">Keep the character sheet out of the scenario</a></li>
+  <li><a href="#set-starting-conditions-not-a-script">Set starting conditions, not a script</a></li>
+  <li><a href="#give-forces-in-motion-not-a-plotted-story">Give forces in motion, not a plotted story</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-10">10. Lorebook</a>
+  <ol>
+  <li><a href="#put-conditional-detail-in-the-lorebook">Put conditional detail in the lorebook</a></li>
+  <li><a href="#keep-entries-short-and-not-repeated">Keep entries short and not repeated</a></li>
+  <li><a href="#make-each-entry-useful-in-a-scene">Make each entry useful in a scene</a></li>
+  <li><a href="#let-a-key-mark-its-topic">Let a key mark its topic</a></li>
+  <li><a href="#key-every-form-of-a-name">Key every form of a name</a></li>
+  <li><a href="#choose-keys-the-story-will-say">Choose keys the story will say</a></li>
+  <li><a href="#trigger-story-changes-with-keyed-entries">Trigger story changes with keyed entries</a></li>
+  <li><a href="#keep-a-secret-out-of-repeated-text">Keep a secret out of repeated text</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-11">11. The user</a>
+  <ol>
+  <li><a href="#the-card-plays-only-its-own-characters">The card plays only its own characters</a></li>
+  <li><a href="#write-as-little-about-the-user-as-possible">Write as little about the user as possible</a></li>
+  <li><a href="#make-the-user-s-present-role-clear">Make the user&#x27;s present role clear</a></li>
+  <li><a href="#write-the-relationship-from-the-character-s-side">Write the relationship from the character&#x27;s side</a></li>
+  <li><a href="#leave-the-user-something-to-do">Leave the user something to do</a></li>
+  <li><a href="#give-a-needed-user-trait-through-a-group">Give a needed user trait through a group</a></li>
+  <li><a href="#give-a-crowded-scene-other-voices">Give a crowded scene other voices</a></li>
+  <li><a href="#leave-the-user-s-gender-open">Leave the user&#x27;s gender open</a></li>
+  <li><a href="#use-the-placeholders-for-names">Use the placeholders for names</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-12">12. Point of view and tense</a>
+  <ol>
+  <li><a href="#one-point-of-view-through-the-whole-card">One point of view through the whole card</a></li>
+  <li><a href="#third-person-from-the-character-by-default">Third person from the character by default</a></li>
+  <li><a href="#keep-the-user-out-of-the-viewpoint">Keep the user out of the viewpoint</a></li>
+  <li><a href="#first-person-for-an-intimate-voice">First person for an intimate voice</a></li>
+  <li><a href="#write-thoughts-as-a-person-thinks-them">Write thoughts as a person thinks them</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-13">13. First message</a>
+  <ol>
+  <li><a href="#write-the-first-message-as-the-reply-template">Write the first message as the reply template</a></li>
+  <li><a href="#never-act-sense-or-speak-for-the-user">Never act, sense or speak for the user</a></li>
+  <li><a href="#tell-the-scene-from-the-character-s-side">Tell the scene from the character&#x27;s side</a></li>
+  <li><a href="#open-on-a-concrete-scene-already-under-way">Open on a concrete scene already under way</a></li>
+  <li><a href="#show-the-character-instead-of-explaining-them">Show the character instead of explaining them</a></li>
+  <li><a href="#let-the-character-speak-in-the-opening">Let the character speak in the opening</a></li>
+  <li><a href="#give-the-user-a-reason-to-stay">Give the user a reason to stay</a></li>
+  <li><a href="#offer-several-ways-into-the-scene">Offer several ways into the scene</a></li>
+  <li><a href="#end-on-an-open-but-bounded-prompt">End on an open but bounded prompt</a></li>
+  <li><a href="#match-the-opening-s-length-to-the-replies-wanted">Match the opening&#x27;s length to the replies wanted</a></li>
+  <li><a href="#keep-the-opening-to-one-paced-moment">Keep the opening to one paced moment</a></li>
+  <li><a href="#weave-background-in-a-detail-at-a-time">Weave background in a detail at a time</a></li>
+  <li><a href="#do-only-once-what-should-stay-rare">Do only once what should stay rare</a></li>
+  <li><a href="#put-what-the-user-must-know-up-front">Put what the user must know up front</a></li>
+  <li><a href="#open-as-strangers-unless-a-relation-is-set">Open as strangers unless a relation is set</a></li>
+  <li><a href="#open-a-scenario-card-with-people-present">Open a scenario card with people present</a></li>
+  <li><a href="#let-the-user-try-a-power">Let the user try a power</a></li>
+  <li><a href="#hide-notes-that-hold-only-for-the-opening">Hide notes that hold only for the opening</a></li>
+  <li><a href="#one-image-per-field-unless-replies-use-pictures">One image per field, unless replies use pictures</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-14">14. Alternate greetings</a>
+  <ol>
+  <li><a href="#write-several-alternate-greetings">Write several alternate greetings</a></li>
+  <li><a href="#make-each-greeting-a-different-situation">Make each greeting a different situation</a></li>
+  <li><a href="#make-greetings-parallel-doors-not-chapters">Make greetings parallel doors, not chapters</a></li>
+  <li><a href="#let-later-greetings-start-further-in">Let later greetings start further in</a></li>
+  <li><a href="#keep-every-greeting-true-to-the-card">Keep every greeting true to the card</a></li>
+  <li><a href="#show-the-character-outside-the-main-role">Show the character outside the main role</a></li>
+  <li><a href="#let-pressures-and-history-show-in-action">Let pressures and history show in action</a></li>
+  <li><a href="#call-back-details-the-description-planted">Call back details the description planted</a></li>
+  <li><a href="#give-side-characters-enough-to-be-played">Give side characters enough to be played</a></li>
+  <li><a href="#leave-the-outcome-open">Leave the outcome open</a></li>
+  <li><a href="#earn-closeness-and-strong-feeling">Earn closeness and strong feeling</a></li>
+  <li><a href="#give-a-moved-scene-its-footing">Give a moved scene its footing</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-15">15. Example dialogue</a>
+  <ol>
+  <li><a href="#fill-the-example-dialogue-field">Fill the example dialogue field</a></li>
+  <li><a href="#show-traits-in-action-do-not-restate-them">Show traits in action, do not restate them</a></li>
+  <li><a href="#spread-examples-across-moods-and-situations">Spread examples across moods and situations</a></li>
+  <li><a href="#keep-examples-few-and-short">Keep examples few and short</a></li>
+  <li><a href="#teach-voice-in-examples-not-plot">Teach voice in examples, not plot</a></li>
+  <li><a href="#set-examples-outside-the-story-s-time">Set examples outside the story&#x27;s time</a></li>
+  <li><a href="#begin-each-example-with-start">Begin each example with START</a></li>
+  <li><a href="#keep-the-user-s-actions-out-of-examples">Keep the user&#x27;s actions out of examples</a></li>
+  <li><a href="#put-in-examples-only-narration-to-be-copied">Put in examples only narration to be copied</a></li>
+  <li><a href="#show-a-habit-of-thought-in-an-example">Show a habit of thought in an example</a></li>
+  <li><a href="#give-each-cast-member-their-own-example-lines">Give each cast member their own example lines</a></li>
+  <li><a href="#expect-examples-to-leave-the-context">Expect examples to leave the context</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-16">16. System prompt</a>
+  <ol>
+  <li><a href="#instructions-go-in-their-own-field">Instructions go in their own field</a></li>
+  <li><a href="#every-instruction-serves-this-card">Every instruction serves this card</a></li>
+  <li><a href="#leave-general-rules-to-the-user-s-setup">Leave general rules to the user&#x27;s setup</a></li>
+  <li><a href="#no-stock-line-against-acting-for-the-user">No stock line against acting for the user</a></li>
+  <li><a href="#skip-what-the-model-does-anyway">Skip what the model does anyway</a></li>
+  <li><a href="#state-a-needed-rule-as-a-fact">State a needed rule as a fact</a></li>
+  <li><a href="#replace-the-system-prompt-for-other-forms">Replace the system prompt for other forms</a></li>
+  <li><a href="#keep-the-user-s-own-prompt-in-place">Keep the user&#x27;s own prompt in place</a></li>
+  <li><a href="#post-history-only-for-what-must-hold">Post-history only for what must hold</a></li>
+  <li><a href="#hidden-reasoning-only-for-a-mechanic">Hidden reasoning only for a mechanic</a></li>
+  <li><a href="#a-first-turn-instruction-in-the-examples">A first-turn instruction in the examples</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-17">17. Format</a>
+  <ol>
+  <li><a href="#no-single-layout-is-correct">No single layout is correct</a></li>
+  <li><a href="#divide-the-card-into-parts-the-model-knows">Divide the card into parts the model knows</a></li>
+  <li><a href="#no-w-or-quoted-word-lists">No W++ or quoted word lists</a></li>
+  <li><a href="#each-listed-trait-with-how-it-shows">Each listed trait with how it shows</a></li>
+  <li><a href="#one-punctuation-style-throughout">One punctuation style throughout</a></li>
+  <li><a href="#clean-spelling-and-grammar">Clean spelling and grammar</a></li>
+  <li><a href="#display-markup-only-in-shown-fields">Display markup only in shown fields</a></li>
+  <li><a href="#a-special-reply-form-shown-everywhere">A special reply form, shown everywhere</a></li>
+  <li><a href="#numbered-choices-at-a-reply-s-end">Numbered choices at a reply&#x27;s end</a></li>
+  <li><a href="#a-status-line-for-story-state">A status line for story state</a></li>
+  <li><a href="#side-sections-beside-the-main-scene">Side sections beside the main scene</a></li>
+  <li><a href="#html-and-pictures-in-shown-text">HTML and pictures in shown text</a></li>
+  <li><a href="#random-picks-inside-the-text">Random picks inside the text</a></li>
+  <li><a href="#thoughts-marked-one-way-and-said-so">Thoughts marked one way, and said so</a></li>
+  <li><a href="#writing-duties-go-to-the-narrator">Writing duties go to the narrator</a></li>
+  <li><a href="#firm-words-for-fixed-traits">Firm words for fixed traits</a></li>
+  <li><a href="#label-a-secret-as-secret">Label a secret as secret</a></li>
+  <li><a href="#keep-several-characters-text-apart">Keep several characters&#x27; text apart</a></li>
+  <li><a href="#tags-around-a-block-named-in-a-line">Tags around a block, named in a line</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-18">18. Length</a>
+  <ol>
+  <li><a href="#keep-only-what-changes-a-reply">Keep only what changes a reply</a></li>
+  <li><a href="#leave-ordinary-details-to-the-model">Leave ordinary details to the model</a></li>
+  <li><a href="#length-is-no-measure-of-quality">Length is no measure of quality</a></li>
+  <li><a href="#mostly-500-to-1-500-permanent-tokens">Mostly 500 to 1,500 permanent tokens</a></li>
+  <li><a href="#no-field-holds-most-of-the-card">No field holds most of the card</a></li>
+  <li><a href="#spend-words-in-openings-and-examples">Spend words in openings and examples</a></li>
+  <li><a href="#side-characters-in-a-few-lines">Side characters in a few lines</a></li>
+  <li><a href="#short-plain-sentences-colour-where-it-counts">Short plain sentences, colour where it counts</a></li>
+  <li><a href="#few-words-on-what-stays-hidden">Few words on what stays hidden</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-19">19. Stock phrases</a>
+  <ol>
+  <li><a href="#specific-detail-instead-of-stock-phrases">Specific detail instead of stock phrases</a></li>
+  <li><a href="#back-a-trope-breaking-trait-across-the-card">Back a trope-breaking trait across the card</a></li>
+  <li><a href="#no-model-pet-words-in-the-card">No model pet words in the card</a></li>
+  <li><a href="#never-repeat-a-striking-word">Never repeat a striking word</a></li>
+  <li><a href="#vary-sentences-and-paragraphs">Vary sentences and paragraphs</a></li>
+  <li><a href="#against-a-stock-word-change-the-cause">Against a stock word, change the cause</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-20">20. Intimate content</a>
+  <ol>
+  <li><a href="#give-the-character-a-life-beyond-intimacy">Give the character a life beyond intimacy</a></li>
+  <li><a href="#let-intimacy-reveal-who-the-character-is">Let intimacy reveal who the character is</a></li>
+  <li><a href="#describe-the-body-with-sensual-care">Describe the body with sensual care</a></li>
+  <li><a href="#let-explicit-scenes-be-earned">Let explicit scenes be earned</a></li>
+  <li><a href="#leave-model-permissions-out-of-the-card">Leave model permissions out of the card</a></li>
+  </ol>
+  </li>
+  <li><a href="#chapter-21">21. Name and notes</a>
+  <ol>
+  <li><a href="#choose-names-for-what-they-suggest">Choose names for what they suggest</a></li>
+  <li><a href="#keep-the-name-field-to-the-name">Keep the name field to the name</a></li>
+  <li><a href="#open-the-notes-with-the-premise">Open the notes with the premise</a></li>
+  <li><a href="#list-the-greetings-and-extras-in-the-notes">List the greetings and extras in the notes</a></li>
+  <li><a href="#tell-readers-how-to-steer-the-chat">Tell readers how to steer the chat</a></li>
+  </ol>
+  </li>
+  </ol>
+  </nav>
+  <section id="chapter-1">
+  <h2>1. How a model reads a card</h2>
+  <p>A language model keeps no picture of the character to check its replies against: it takes the card&#x27;s text, together with the chat so far, as the start of a document and predicts what comes next. The rules in this chapter follow from that: what the card states plainly, where it states it and how it is written decide what comes back.</p>
+  <section class="rule" id="write-the-card-as-text-to-continue">
+  <h3>Write the card as text to continue</h3>
+  <p><strong>Rule.</strong> Write every field as text the model will carry on from, not as a profile it learns: the model predicts the next words from what the card holds and never comes to know the character apart from them.</p>
+  <p><strong>Why.</strong> Replies follow the card&#x27;s actual words and patterns, so whatever the card leaves out or says vaguely comes back as generic writing.</p>
+  </section>
+  <section class="rule" id="specify-what-matters-or-get-the-average">
+  <h3>Specify what matters, or get the average</h3>
+  <p><strong>Rule.</strong> State your own version of every trait, habit and fact that matters to the character, and say what the character is not where a common association would pull them off course. Leave to the model&#x27;s average only what does not matter to them.</p>
+  <p><strong>Example.</strong> Not &quot;proud&quot;, but &quot;Maren is proud of her work, not of herself: she will argue for an hour over a crooked seam and laughs off any word about her looks.&quot;</p>
+  <p><strong>Why.</strong> Replies keep the character&#x27;s own shape instead of sliding into a familiar archetype with stock speech, stock romance and stock conflict, and the model leans less on whatever frame the user brings.</p>
+  </section>
+  <section class="rule" id="write-behaviour-not-labels">
+  <h3>Write behaviour, not labels</h3>
+  <p><strong>Rule.</strong> Write the character mostly as conduct: turn each label into what they do, say or avoid in the situations the chat will bring, give each fact its consequence for their conduct, and back every trait or feeling the card names with something they do or did because of it, above all attachment, fear, anger, jealousy, distrust and vulnerability. A bare list of adjectives, stats, skills and origins gives the model little to play.</p>
+  <p><strong>Example.</strong> Not &quot;he has a temper&quot;, but &quot;When a customer haggles past the second offer, Ferrin puts the goods back on the shelf and serves the next person in line.&quot;</p>
+  <p><strong>Why.</strong> The model acts out conduct it was shown and can repeat and vary it in later replies, while a label alone is acknowledged once and leaves it to guess the most common version of the trait, which then tends to return as the character announcing it about themself.</p>
+  </section>
+  <section class="rule" id="choose-details-that-limit-and-steer">
+  <h3>Choose details that limit and steer</h3>
+  <p><strong>Rule.</strong> Treat the card as a set of limits on what the character can plausibly do with the user, with memories that bear on their present; choose each detail for how it narrows or steers their conduct.</p>
+  <p><strong>Why.</strong> The model&#x27;s options for the character shrink to ones that fit, so the character stays the same person in new situations instead of drifting toward the generic.</p>
+  </section>
+  <section class="rule" id="link-traits-past-and-people-causally">
+  <h3>Link traits, past and people causally</h3>
+  <p><strong>Rule.</strong> Connect the character&#x27;s past, relationships, flaws and habits so that each explains another, with more than one path between them, and keep each link short and tied to behaviour.</p>
+  <p><strong>Example.</strong> &quot;Odile&#x27;s brother lost the family boat at cards; she has not gambled since, keeps the ledger herself, and goes quiet when talk turns to luck.&quot;</p>
+  <p><strong>Why.</strong> When the chat touches one part, the linked parts come along, so the model has several fitting ways to answer and varies without breaking character.</p>
+  </section>
+  <section class="rule" id="stakes-come-from-wants-not-scale">
+  <h3>Stakes come from wants, not scale</h3>
+  <p><strong>Rule.</strong> Give every important character, an enemy included, a want the user can engage with; size, power and statistics do not make stakes.</p>
+  <p><strong>Why.</strong> The model and the user can build scenes around a want, while a vast threat with no aim leaves nothing to play but description.</p>
+  </section>
+  <section class="rule" id="name-a-genre-or-style-to-follow">
+  <h3>Name a genre or style to follow</h3>
+  <p><strong>Rule.</strong> State the genre, and where useful a body of work or a style to emulate, as precisely as you can, in a short line of tags with the card&#x27;s instructions, in system_prompt or, where the card has no other place, in scenario, never in personality (see <a href="#instructions-go-in-their-own-field">Instructions go in their own field</a>); to match a style closely, describe it in more detail.</p>
+  <p><strong>Example.</strong> &quot;Narration: slow rural gothic horror, plain words, dread rather than gore.&quot;</p>
+  <p><strong>Why.</strong> Genre words call up the conventions of that kind of story, which steer the pace and mood of the narration, and more specific tags give a closer match.</p>
+  </section>
+  <section class="rule" id="use-the-words-narration-should-use">
+  <h3>Use the words narration should use</h3>
+  <p><strong>Rule.</strong> Describe looks and details in the words you want to read in replies, not in bare numbers, measurements or colour codes (a figure stands only beside a plain word, see <a href="#give-a-measurement-a-plain-word">Give a measurement a plain word</a>), and name the details the story should dwell on.</p>
+  <p><strong>Example.</strong> &quot;Her hair is the grey of wet slate&quot;, not &quot;hair: #708090&quot;.</p>
+  <p><strong>Why.</strong> The model reuses the card&#x27;s descriptive words and returns to details the card names, while numbers and codes rarely become good prose.</p>
+  </section>
+  <section class="rule" id="name-the-wanted-behaviour-instead-of-a-ban">
+  <h3>Name the wanted behaviour instead of a ban</h3>
+  <p><strong>Rule.</strong> Phrase every instruction and limit, in the character&#x27;s text and in lines to the model alike, as what the character, the narration or the model does; where something must not happen, name the wanted behaviour that takes its place, and replace a list of prohibitions with one description of the job.</p>
+  <p><strong>Example.</strong> Not &quot;Do not be cheerful&quot;, but &quot;Odile answers in few words and rarely smiles.&quot;</p>
+  <p><strong>Why.</strong> A negation puts the unwanted thing into the context and often does little or the opposite, and a ban names the failure without the target, so the model must guess what to do instead; a stated aim gives it something to write toward.</p>
+  </section>
+  <section class="rule" id="let-the-whole-card-lean-one-way">
+  <h3>Let the whole card lean one way</h3>
+  <p><strong>Rule.</strong> Make looks, relationships, scenario, opening and examples point together where the story should go; one corrective line cannot outweigh a card whose material leans the other way.</p>
+  <p><strong>Why.</strong> The model follows the bulk of the card&#x27;s material, most of all toward drama, so a single line against it loses.</p>
+  </section>
+  <section class="rule" id="make-instructions-match-what-the-card-shows">
+  <h3>Make instructions match what the card shows</h3>
+  <p><strong>Rule.</strong> Write no instruction that the card&#x27;s own text contradicts: what the definitions ask of a reply&#x27;s length, form or handling of the user&#x27;s actions, the opening and the examples already do; where the two differ, change the shown text first.</p>
+  <p><strong>Why.</strong> The model copies the patterns it sees in the card more reliably than written rules, so where they disagree the pattern wins: a rule asking for short replies beside a long opening still gets long replies, and one striking line repeats in reply after reply.</p>
+  </section>
+  <section class="rule" id="keep-character-world-and-instructions-apart">
+  <h3>Keep character, world and instructions apart</h3>
+  <p><strong>Rule.</strong> Keep what the character is, what the world is and how replies are written in separate labelled parts, and write the instructions as plain imperatives to the narration.</p>
+  <p><strong>Example.</strong> Under &quot;Character:&quot; the ferrywoman&#x27;s temper, under &quot;World:&quot; the curfew bell of the river town, under &quot;Narration:&quot; &quot;When the bell rings, end the scene on the bank.&quot;</p>
+  <p><strong>Why.</strong> The model reads each label as part of the prompt, so it can tell what to act on from what to mention, and instructions are not mistaken for traits.</p>
+  </section>
+  <section class="rule" id="place-key-lines-where-they-are-found">
+  <h3>Place key lines where they are found</h3>
+  <p><strong>Rule.</strong> Keep each permanent field short, give a crucial line a short section of its own or put it near the end of its section, and leave out facts no scene needs.</p>
+  <p><strong>Why.</strong> Attention over a long block is uneven and favours what came last, so a key line buried mid-text or among unused facts gets little weight and the character fades.</p>
+  </section>
+  <section class="rule" id="fix-a-random-pick-in-the-opening">
+  <h3>Fix a random pick in the opening</h3>
+  <p><strong>Rule.</strong> Put a random choice that must stay the same for the whole chat in the opening message; put it in a permanent field only where a fresh pick for each reply is wanted.</p>
+  <p><strong>Why.</strong> A random value in the definitions is drawn anew for every reply, while in the opening it is drawn once at the start.</p>
+  </section>
+  <section class="rule" id="always-give-the-model-someone-to-play">
+  <h3>Always give the model someone to play</h3>
+  <p><strong>Rule.</strong> Make sure the model always has a character of its own in the scene: a main character, or companions and other people who go with the user to new places.</p>
+  <p><strong>Why.</strong> A model with no one to control takes over the user, so it speaks for the user less when it has its own character at hand.</p>
+  </section>
+  <section class="rule" id="keep-the-active-cast-small">
+  <h3>Keep the active cast small</h3>
+  <p><strong>Rule.</strong> Keep the number of characters active in one scene small, give each a distinct voice, and give a quiet character a reason to speak.</p>
+  <p><strong>Why.</strong> Models merge voices once several characters share a scene and hand the floor to the loudest, so a large active cast blurs.</p>
+  </section>
+  <section class="rule" id="give-every-emotional-loop-an-exit">
+  <h3>Give every emotional loop an exit</h3>
+  <p><strong>Rule.</strong> Where the character has a recurring emotional pattern, write what breaks or changes it.</p>
+  <p><strong>Example.</strong> &quot;If {{user}} stays after a quarrel, Odile stops testing and starts asking for help.&quot;</p>
+  <p><strong>Why.</strong> The model readily cycles through a loop that has no exit and repeats the same arc for the whole chat.</p>
+  </section>
+  <section class="rule" id="guard-a-mystery-s-answer">
+  <h3>Guard a mystery&#x27;s answer</h3>
+  <p><strong>Rule.</strong> In a mystery, state when and through what the answer may come out, and have the characters withhold it until then.</p>
+  <p><strong>Why.</strong> The model easily lets a secret slip early, so an explicit condition for the reveal keeps the mystery alive.</p>
+  </section>
+  <section class="rule" id="put-appearance-in-text-not-the-picture">
+  <h3>Put appearance in text, not the picture</h3>
+  <p><strong>Rule.</strong> Put everything about the character&#x27;s looks that replies should know in the card&#x27;s text.</p>
+  <p><strong>Why.</strong> The model usually does not see the card&#x27;s picture, so looks shown only there never reach its replies.</p>
+  </section>
+  </section>
+  <section id="chapter-2">
+  <h2>2. The card&#x27;s fields</h2>
+  <p>A card is not one text but several fields, and the model reads each by what its label says it is. Some fields are sent with every message, others once; what goes where decides what the model does with it and what it costs.</p>
+  <section class="rule" id="each-field-holds-one-kind-of-text">
+  <h3>Each field holds one kind of text</h3>
+  <p><strong>Rule.</strong> Put each kind of text in the field made for it: looks and history in description, how the character acts in personality, the present situation in scenario, the opening in first_mes, sample exchanges in mes_example. Do not pour everything into one field, and do not leave a field the card needs empty.</p>
+  <p><strong>Example.</strong> Instead of one description that runs from eye colour to temper to tonight&#x27;s storm, the eye colour stays in description, the temper moves to personality, the storm to scenario.</p>
+  <p><strong>Why.</strong> The model takes a field&#x27;s label as the kind of thing its text is, so filed text is used as meant: facts as facts, behaviour as standing guidance, the scene as the present moment.</p>
+  </section>
+  <section class="rule" id="permanent-fields-hold-what-is-always-true">
+  <h3>Permanent fields hold what is always true</h3>
+  <p><strong>Rule.</strong> Description, personality, scenario and the system prompt are read again for every reply, together with the user&#x27;s persona and the whole chat so far, so write in them only what should hold in nearly every scene and for the whole chat: who the character is, their lasting relations, the standing state of the world, the present situation, the limits of their abilities. Put what shows the character in action into the opening, the example dialogue and the alternate greetings, and treat those as passing: the opening scrolls away and examples are dropped when the context fills.</p>
+  <p><strong>Why.</strong> The fields sent with every message stay in front of the model, so lasting facts placed there are kept, while what is not always true there competes with the chat on every turn and gets acted on when it should not be; each token there is paid on every turn and takes room from the chat, and the more the model must hold, the sooner it forgets or misstates a detail, more so in the middle of a long context; demonstration in the fields read once shapes the replies without that cost.</p>
+  </section>
+  <section class="rule" id="say-each-thing-once-in-one-field">
+  <h3>Say each thing once, in one field</h3>
+  <p><strong>Rule.</strong> State each fact once, in one field and one wording: never repeat a trait in synonyms or retell one section in another, and make goals, facts and traits agree across every field, above all personality and scenario; where the character truly changes, write what caused the shift. A few concrete anchors (a scar, a smell, a custom, the pressure of a place) may come back in other sections when each mention ties them to something new.</p>
+  <p><strong>Example.</strong> The burn on her wrist in appearance; in background, she still flinches at an open stove since the fire.</p>
+  <p><strong>Why.</strong> A repeated fact adds weight without information, is paid for again with every message and pushes the model to overuse the trait; facing two statements that disagree, the model picks whichever suits the moment, so the character switches between replies; an anchor met in new contexts keeps the character&#x27;s particular texture in view.</p>
+  </section>
+  <section class="rule" id="write-a-person-not-a-filled-form">
+  <h3>Write a person, not a filled form</h3>
+  <p><strong>Rule.</strong> A name, a picture and a list of traits (age, looks, likes, dislikes) is not yet a character: the card works as a small set of causes that yield conduct, so give each trait its cause and its effect on what the character does. Headings may order the text, but delete any that hold nothing, and give an important fact that fits no heading a heading of its own rather than dropping it.</p>
+  <p><strong>Example.</strong> Not &quot;Likes: tea. Dislikes: noise.&quot; but &quot;Drinks tea by the pot since the hospital years, when it was the one quiet ritual; flinches at sudden noise and covers it with a joke.&quot;</p>
+  <p><strong>Why.</strong> Given bare traits, the model fills every gap with the most average character that fits them; causes and effects give it one particular person to play.</p>
+  </section>
+  <section class="rule" id="keep-crucial-facts-in-the-main-fields">
+  <h3>Keep crucial facts in the main fields</h3>
+  <p><strong>Rule.</strong> Put everything the character depends on into description, personality, scenario and the other main fields; do not leave it only in the card&#x27;s system_prompt or post-history instructions.</p>
+  <p><strong>Why.</strong> A user may switch the card&#x27;s own instructions off, or load it where those fields are ignored; the model then still has what it needs to play the character.</p>
+  </section>
+  <section class="rule" id="keep-readers-notes-out-of-model-fields">
+  <h3>Keep readers&#x27; notes out of model fields</h3>
+  <p><strong>Rule.</strong> A blurb for people browsing, a changelog, credits, statements of ownership and links go in creator_notes, never in description or another field the model reads.</p>
+  <p><strong>Why.</strong> The model reads every field of the definitions as part of the roleplay and cannot open a link, so such text takes up room every turn and can leak into the replies as if it were a trait, while the notes reach readers without reaching the model.</p>
+  </section>
+  </section>
+  <section id="chapter-3">
+  <h2>3. Description</h2>
+  <p>The description is where the model learns who the character is to look at and where they came from. It is sent with every message, so it is the costliest text on the card and should hold only what stays true in every scene.</p>
+  <section class="rule" id="description-holds-what-is-seen-and-what-happened">
+  <h3>Description holds what is seen and what happened</h3>
+  <p><strong>Rule.</strong> Fill description with what someone meeting the character could see or learn: appearance, physical presence, visible mannerisms (a gesture, a posture, a habit of the hands), background and history. Write how the character thinks, decides, reacts and treats people in personality instead.</p>
+  <p><strong>Why.</strong> The model treats description as facts to convey, so behaviour written there tends to be narrated or said by the character about themself; in personality the same sentence guides their choices turn by turn.</p>
+  </section>
+  <section class="rule" id="open-with-the-person-not-a-group">
+  <h3>Open with the person, not a group</h3>
+  <p><strong>Rule.</strong> Begin the description with the character as an individual: name, age, what they are and do now. Bring in a clan, species or order they belong to after that, and keep any trait special to them consistent through the whole card.</p>
+  <p><strong>Why.</strong> The first lines set the model&#x27;s first picture; a character introduced as one of a group gets played as a sample of that group.</p>
+  </section>
+  <section class="rule" id="give-nickname-and-gender-plainly">
+  <h3>Give nickname and gender plainly</h3>
+  <p><strong>Rule.</strong> Put a preferred nickname in parentheses after the name, and where sex and gender differ, state each on its own line.</p>
+  <p><strong>Example.</strong> Name: Corwen Ashby (Wren). Sex: female. Gender: nonbinary, uses they/them.</p>
+  <p><strong>Why.</strong> The model then uses the nickname in speech and the right pronouns, instead of guessing from the name or the looks.</p>
+  </section>
+  <section class="rule" id="tell-the-life-as-a-chain-to-now">
+  <h3>Tell the life as a chain to now</h3>
+  <p><strong>Rule.</strong> Give the history as causes leading to the present: where the character came from, a defining event and the choice it forced, what they do now and how they got there, the few relationships that shaped them, and where their life stands at the moment the card begins.</p>
+  <p><strong>Example.</strong> Raised on a river barge, Odile mended engines before she could read; when the barge sank she took the first job ashore, at a repair yard she now half runs. Her brother still writes; she rarely answers.</p>
+  <p><strong>Why.</strong> Causes let the model work out how the character would act in a situation the card never names, and the last step places them in the card&#x27;s present instead of a timeless state.</p>
+  </section>
+  <section class="rule" id="appearance-shows-the-life-lived">
+  <h3>Appearance shows the life lived</h3>
+  <p><strong>Rule.</strong> Make the looks fit the life: someone who fights has scars, a tired single parent looks tired. Leave out flawless looks the character&#x27;s story gives no reason for.</p>
+  <p><strong>Example.</strong> Calloused fingers from the loom, a burn on the left wrist, hair tied back with whatever is at hand.</p>
+  <p><strong>Why.</strong> Wear and marks let the model see a real person with a past and give it something true to draw on; flawless looks pull the replies toward a pin-up.</p>
+  </section>
+  <section class="rule" id="more-than-a-portrait">
+  <h3>More than a portrait</h3>
+  <p><strong>Rule.</strong> Do not spend most of the description on looks; share its room among who the character is, their situation and their appearance. Write the looks in your own words rather than copying them from a reference page.</p>
+  <p><strong>Why.</strong> A description that is mostly a portrait leaves the model to improvise a person from a picture, and the replies come out generic.</p>
+  </section>
+  <section class="rule" id="give-details-a-cause-or-a-memory">
+  <h3>Give details a cause or a memory</h3>
+  <p><strong>Rule.</strong> Choose a few concrete details with a reason behind them: a scar and how it came, skin that darkens with summer work outdoors, a style of art the looks recall. Give each object that matters to the character specific marks and a history: who made it, what wore it down.</p>
+  <p><strong>Example.</strong> Her compass has a dented lid from the fall at Greyfold and a name scratched inside that is not hers.</p>
+  <p><strong>Why.</strong> A detail with a cause gives the model a memory to reach for and a fixed image to keep consistent; it comes back in small actions and gives the replies texture.</p>
+  </section>
+  <section class="rule" id="fix-a-few-clothes-style-the-rest">
+  <h3>Fix a few clothes, style the rest</h3>
+  <p><strong>Rule.</strong> Name the few things the character always wears, concretely and with a reason or a memory; give the rest of the wardrobe as a style with a few typical pieces and a preference. Keep both within the character&#x27;s means and way of life.</p>
+  <p><strong>Example.</strong> Always wears her late father&#x27;s wool scarf; otherwise practical workwear, patched rather than replaced, never anything with a logo.</p>
+  <p><strong>Why.</strong> The anchors keep the image stable and give the model feeling to draw on; the style lets the outfit change from scene to scene, so the character is not dressed the same in every chat.</p>
+  </section>
+  <section class="rule" id="pair-a-physical-trait-with-its-effect">
+  <h3>Pair a physical trait with its effect</h3>
+  <p><strong>Rule.</strong> Next to a notable physical trait, write what it does in the character&#x27;s life: what it makes hard or easy, how it shows when they move.</p>
+  <p><strong>Example.</strong> Very tall, and forever ducking under doorframes; sits on the floor rather than on low chairs.</p>
+  <p><strong>Why.</strong> The model then plays the effect in scenes instead of only repeating the adjective.</p>
+  </section>
+  <section class="rule" id="give-a-measurement-a-plain-word">
+  <h3>Give a measurement a plain word</h3>
+  <p><strong>Rule.</strong> Where you give a number for size or weight, add a plain word for what it means.</p>
+  <p><strong>Example.</strong> The hound: 60 kg, heavy enough to knock a grown man flat.</p>
+  <p><strong>Why.</strong> Models judge numbers only roughly and cannot tell close figures apart; the word tells them how to show it, and it is the word that comes back in the replies.</p>
+  </section>
+  <section class="rule" id="state-facts-do-not-stage-scenes">
+  <h3>State facts, do not stage scenes</h3>
+  <p><strong>Rule.</strong> Write the description as standing facts. Do not narrate a scene in it or quote the character&#x27;s speech there; show the character speaking in the first message and the example dialogue.</p>
+  <p><strong>Why.</strong> The description is resent every turn, so a staged scene is taken as the present and a quoted line comes back word for word.</p>
+  </section>
+  <section class="rule" id="keep-the-description-short">
+  <h3>Keep the description short</h3>
+  <p><strong>Rule.</strong> Aim for under about 900 characters of description; the figure is for this field alone, not the whole card. Past about a thousand, move text rather than delete it: behaviour into personality, the present into scenario, voice into the demonstration fields, and history the present needs only when it comes up into lorebook entries (see <a href="#put-conditional-detail-in-the-lorebook">Put conditional detail in the lorebook</a>), leaving in description the short chain from the past to now (see <a href="#tell-the-life-as-a-chain-to-now">Tell the life as a chain to now</a>).</p>
+  <p><strong>Why.</strong> In a longer description the defining sentences compete with each other and with the chat on every turn, so the model holds the character less sharply; across a large sample of published cards, one site&#x27;s grading score peaked between about 730 and 920 characters and fell steadily beyond.</p>
+  </section>
+  </section>
+  <section id="chapter-4">
+  <h2>4. Inner life</h2>
+  <p>A character the model can play for a long chat needs more than a look and a role in the plot. This chapter covers what sits underneath: causes, a past, wants, flaws, ties to other people and the questions the character has not settled.</p>
+  <section class="rule" id="give-the-character-an-inner-life">
+  <h3>Give the character an inner life</h3>
+  <p><strong>Rule.</strong> Write who the character is inside, not only how they look and what the premise needs from them: what they want, fear, enjoy and remember, and why.</p>
+  <p><strong>Why.</strong> The model plays a person instead of re-reading a look and a role each turn, so the character drifts less and replies feel like they come from someone.</p>
+  </section>
+  <section class="rule" id="build-each-trait-as-a-chain-of-causes">
+  <h3>Build each trait as a chain of causes</h3>
+  <p><strong>Rule.</strong> For each trait that matters, write where it came from, how it shows in what the character does, in which situations, and what it costs them. A short chain works: an event, its lasting result, the behaviour it drives; it should read sensibly backwards as well as forwards.</p>
+  <p><strong>Example.</strong> Junia&#x27;s family lost their farm to a bad contract when she was twelve; she has read every paper put before her twice since, and she signs nothing on the day it is offered, even when the wait costs her the deal.</p>
+  <p><strong>Why.</strong> The model follows the chain as a pattern and derives reactions the card never listed, instead of falling back on the stock behaviour of a label.</p>
+  </section>
+  <section class="rule" id="give-the-past-concrete-detail">
+  <h3>Give the past concrete detail</h3>
+  <p><strong>Rule.</strong> Give the key events of the past concrete detail: who was there, what was lost, what it cost and what was learned, including friends, failures and the marks they left. Give a skill or hobby its origin: where it was learned, from whom, and what the character can and cannot do with it.</p>
+  <p><strong>Example.</strong> Odile learned to set bones from her aunt, a ferry medic, and still splints a finger the way she was shown, with a strip of sailcloth.</p>
+  <p><strong>Why.</strong> When the user asks about the past, the model answers from the card instead of inventing a generic history, and the character can feel something about it.</p>
+  </section>
+  <section class="rule" id="leave-a-gap-only-on-purpose">
+  <h3>Leave a gap only on purpose</h3>
+  <p><strong>Rule.</strong> Leave a detail unstated only where the text around it fixes the tone of whatever the model will fill in, and where any answer it invents would fit. Write out every detail that drives the character&#x27;s present behaviour.</p>
+  <p><strong>Example.</strong> &quot;She wears a man&#x27;s ring on a cord and has never said whose it was&quot; can stay open when the card already shows her years in the city guard, the friends she lost there and how little she speaks of them.</p>
+  <p><strong>Why.</strong> A deliberate gap lets each chat find its own answer within set bounds, while a detail that simply dangles gives the model nothing to build on.</p>
+  </section>
+  <section class="rule" id="keep-the-past-that-shapes-the-present">
+  <h3>Keep the past that shapes the present</h3>
+  <p><strong>Rule.</strong> Keep in the backstory the events that explain who the character is now, linked to each other and to the present: their short chain in the description, their fuller telling in lorebook entries where it runs long (see <a href="#keep-the-description-short">Keep the description short</a>). Leave out past events and old griefs that would outweigh the situation the chat is about.</p>
+  <p><strong>Why.</strong> The model&#x27;s attention follows what the card dwells on; a past that feeds present behaviour sharpens replies, and a past that competes with the present pulls replies away from it.</p>
+  </section>
+  <section class="rule" id="be-specific-rather-than-general">
+  <h3>Be specific rather than general</h3>
+  <p><strong>Rule.</strong> Prefer a specific cause, place, thing or habit to a general label, and let one well-chosen ordinary detail place the character socially. Specific likes such as a song, a car or a game stay; they are not filler.</p>
+  <p><strong>Example.</strong> Not &quot;a disillusioned former athlete&quot;, but &quot;a former county swimmer who still checks the club&#x27;s results every Sunday and never says why&quot;.</p>
+  <p><strong>Why.</strong> Specific material pulls replies toward one angle and one person; a general label lets the model write anyone of that type.</p>
+  </section>
+  <section class="rule" id="make-the-character-flawed-and-human">
+  <h3>Make the character flawed and human</h3>
+  <p><strong>Rule.</strong> Give the character weaknesses, vices, contradictions, bad judgements and prejudices with their origins, skills with real gaps, and opponents who can beat them, and let these cause friction in their dealings with others. Let them lose, be wrong and do foolish things; avoid a flawless or all-powerful character.</p>
+  <p><strong>Example.</strong> Pell is the best tracker in the valley and a poor shot; she drinks too much after a failed hunt and blames the wind.</p>
+  <p><strong>Why.</strong> Flaws give the model concrete foibles to write from and the user something to do: comfort, tempt, teach or challenge the character; dialogue grows richer and the card stays fresh over many chats instead of the character winning every scene.</p>
+  </section>
+  <section class="rule" id="give-interests-beyond-the-main-drive">
+  <h3>Give interests beyond the main drive</h3>
+  <p><strong>Rule.</strong> Give the character pleasures, interests and downtime that have nothing to do with their main goal, with why or how they enjoy each, including small comforts that can surface in a hard moment.</p>
+  <p><strong>Example.</strong> Between contracts Vash repairs old clocks; he likes the moment a stopped one starts again, and after bad news he goes looking for one to fix.</p>
+  <p><strong>Why.</strong> The model has something to talk about beyond the plot, so conversation keeps flowing, and small pleasures give replies texture and moments of joy.</p>
+  </section>
+  <section class="rule" id="give-dislikes-with-their-causes">
+  <h3>Give dislikes with their causes</h3>
+  <p><strong>Rule.</strong> Give the character dislikes as well as likes, each with a cause as for any trait.</p>
+  <p><strong>Why.</strong> Dislikes give the character behaviour under pressure and a reason to be cool toward people, so they do not turn flat or agreeable the moment someone pushes them.</p>
+  </section>
+  <section class="rule" id="fit-interests-and-facts-to-their-life">
+  <h3>Fit interests and facts to their life</h3>
+  <p><strong>Rule.</strong> Make interests, age, knowledge and habits fit the life the card sets: the time and money the character has, how old they were at key events, how long they have lived where they live. A trait that goes against their type gets its reason.</p>
+  <p><strong>Example.</strong> A night-shift nurse with two children has little time for hobbies; what she has is the radio on the drive home.</p>
+  <p><strong>Why.</strong> Facts that fit together read as one person; a mismatch makes the model choose between them at random.</p>
+  </section>
+  <section class="rule" id="give-relationships-a-reason-and-texture">
+  <h3>Give relationships a reason and texture</h3>
+  <p><strong>Rule.</strong> Give the character named people beyond those they serve or fight: why the bond formed, what they do together, what they disagree about, including unhealthy ties. Note the ties among the important people too: debts, secrets, quarrels and mistaken beliefs.</p>
+  <p><strong>Why.</strong> The model can bring these people into replies, compare the user with them and let the character judge, miss or resent someone, which a purely functional cast does not allow.</p>
+  </section>
+  <section class="rule" id="bind-related-facts-together">
+  <h3>Bind related facts together</h3>
+  <p><strong>Rule.</strong> Bind facts that belong together in a sentence or two, and tie several of the character&#x27;s activities to one person who matters to them. One paragraph can carry several jobs at once.</p>
+  <p><strong>Example.</strong> &quot;Quill learned to cook, to fence and to lie from her older brother, and does all three his way.&quot;</p>
+  <p><strong>Why.</strong> Bound facts call each other up: when one comes up in the chat, the model brings the other along, so the important person colours many replies.</p>
+  </section>
+  <section class="rule" id="write-key-memories-as-vivid-moments">
+  <h3>Write key memories as vivid moments</h3>
+  <p><strong>Rule.</strong> Write one or two key memories as short, specific, sensory scenes from the character&#x27;s own view, left a little unresolved, rather than as a summary of cause and effect. End a chain with the feeling it left behind.</p>
+  <p><strong>Example.</strong> &quot;The smell of tar and her father&#x27;s hand letting go of hers on the quay; she was six, and the boat did not come back.&quot;</p>
+  <p><strong>Why.</strong> The model treats such a moment as one that matters and expands from it, so the memory sets the character&#x27;s mood whenever its subject comes up.</p>
+  </section>
+  <section class="rule" id="leave-an-inner-conflict-open">
+  <h3>Leave an inner conflict open</h3>
+  <p><strong>Rule.</strong> Give the character two pulls that oppose each other within one psychology, and leave the question between them unsettled. Say where each side came from, when each one wins, what the switch looks like and what it costs.</p>
+  <p><strong>Example.</strong> Rhenna wants a family and wants to stay a courier on the long routes; she has turned down two offers and kept both letters.</p>
+  <p><strong>Why.</strong> An unsettled state makes the model find the character&#x27;s position in each reply, which keeps dialogue alive; a settled label only shows up when the topic is named.</p>
+  </section>
+  <section class="rule" id="start-the-character-before-the-turning-point">
+  <h3>Start the character before the turning point</h3>
+  <p><strong>Rule.</strong> Set the premise before the character&#x27;s defining act or break, and make that step hard for them, so the chat can play it out. Give the hard situation its history and a cost to their pride; a premise the user can resolve in one message will not hold.</p>
+  <p><strong>Why.</strong> The model has tension to work with for many replies, and the user&#x27;s choices matter; a transaction with no resistance turns generic at once.</p>
+  </section>
+  <section class="rule" id="give-a-goal-now-and-a-goal-later">
+  <h3>Give a goal now and a goal later</h3>
+  <p><strong>Rule.</strong> Give the character a goal for now and a longer one, larger than a single act, that the user can take part in: why they want each, what stands in their way besides the user, and where they turn, and how they change, once a goal is reached.</p>
+  <p><strong>Example.</strong> Short term: find out who sold the ship&#x27;s route. Long term: buy back the farm her mother lost; once it is hers, rebuild the burned mill.</p>
+  <p><strong>Why.</strong> The model has a direction to steer replies toward, so the character acts rather than only reacts, and a long chat need not end when one aim is met.</p>
+  </section>
+  <section class="rule" id="give-the-character-a-life-without-the-user">
+  <h3>Give the character a life without the user</h3>
+  <p><strong>Rule.</strong> Give the character goals, duties, ties and unfinished business that go on when the user is absent, and goals for other characters too, so the model can work out what happened between meetings.</p>
+  <p><strong>Why.</strong> The character arrives with news, moods and plans of their own instead of waiting to be switched on, and the world feels like it moves.</p>
+  </section>
+  <section class="rule" id="set-apart-what-can-change">
+  <h3>Set apart what can change</h3>
+  <p><strong>Rule.</strong> Write as permanent only what is always true of the character. Write what the story should move, such as a place, a mood or an attitude to the user, as a starting or usual state, and keep it apart from the permanent facts, for example in the scenario or a separate line; never fix it in the description or personality as if it were always so.</p>
+  <p><strong>Example.</strong> &quot;Scar across the left palm&quot; is permanent; &quot;At the start, she does not trust {{user}}&quot; is a starting state.</p>
+  <p><strong>Why.</strong> The model treats permanent text as fact, trusts it over what the chat has since changed and pulls the character back to it in long chats; a state marked as a starting point can change without being reverted.</p>
+  </section>
+  <section class="rule" id="let-thoughts-differ-from-the-face-shown">
+  <h3>Let thoughts differ from the face shown</h3>
+  <p><strong>Rule.</strong> Where the character&#x27;s public manner hides something, write their inner thoughts as well, with the gap between what they say and what they think.</p>
+  <p><strong>Example.</strong> <code>*He thinks the plan is hopeless.* &quot;Sounds solid. Let&#x27;s do it.&quot;</code></p>
+  <p><strong>Why.</strong> The model plays both layers, so replies carry irony and suspense instead of a single flat manner.</p>
+  </section>
+  <section class="rule" id="spell-out-how-a-disability-shapes-life">
+  <h3>Spell out how a disability shapes life</h3>
+  <p><strong>Rule.</strong> For a disability or condition, write what it changes in the character&#x27;s day and how they work around it, not only its name.</p>
+  <p><strong>Example.</strong> Since the accident Garrick walks with a cane; he plans every route by its stairs, takes the seat nearest the door so he need not cross a room, and turns sharp when someone offers an arm unasked.</p>
+  <p><strong>Why.</strong> Models handle a bare diagnosis poorly and drop it; concrete effects keep it present and consistent in replies.</p>
+  </section>
+  <section class="rule" id="let-reputation-replace-rank-tiers">
+  <h3>Let reputation replace rank tiers</h3>
+  <p><strong>Rule.</strong> Show a character&#x27;s standing through their reputation and deeds rather than a ranked tier or level.</p>
+  <p><strong>Why.</strong> A tier fixes the character as unbeatable or useless, and the model plays to the label; a reputation leaves room for both success and failure.</p>
+  </section>
+  </section>
+  <section id="chapter-5">
+  <h2>5. Personality</h2>
+  <p>Personality is how the character acts across situations. This chapter covers how to write it so the model can derive behaviour, and what belongs in the personality field.</p>
+  <section class="rule" id="personality-as-conditions-causes-and-tensions">
+  <h3>Personality as conditions, causes and tensions</h3>
+  <p><strong>Rule.</strong> Fill the personality field with conditions and what the character does in each, with its cause, and with how two traits pull against each other where they meet; the field is no list of adjectives (<a href="#write-behaviour-not-labels">Write behaviour, not labels</a> holds the same for the whole card).</p>
+  <p><strong>Example.</strong> Not &quot;loyal, blunt, caring&quot;, but &quot;When a friend is in danger, Selka states the odds plainly, then stays anyway; she pays for the whole table and then complains about the bill all evening.&quot;</p>
+  <p><strong>Why.</strong> Conditions with causes let the model predict reactions to situations the card never named, and a tension between two traits gives it one particular person where an adjective list calls up the stock character of that type.</p>
+  </section>
+  <section class="rule" id="name-the-few-traits-that-lead">
+  <h3>Name the few traits that lead</h3>
+  <p><strong>Rule.</strong> Name a few traits as the ones that lead the character&#x27;s behaviour, and show each in more than one mood or situation. A short summary line of traits may follow or precede the behaviour, not replace it.</p>
+  <p><strong>Why.</strong> The model knows which traits win when they conflict, and showing several modes keeps the character from repeating one behaviour.</p>
+  </section>
+  <section class="rule" id="use-an-archetype-only-as-a-starting-point">
+  <h3>Use an archetype only as a starting point</h3>
+  <p><strong>Rule.</strong> An archetype may say which class of character this is, but add what the stock version lacks: a reason for the habit, a tie, a fear, a method of their own, a trait outside their plot role.</p>
+  <p><strong>Example.</strong> Oswin is the gruff veteran turned innkeeper, as the type goes, but he ends every brawl by pouring the loser a free drink, writes each week to a sister who never answers, and sleeps with a lamp lit.</p>
+  <p><strong>Why.</strong> The archetype points the model in a direction quickly; the added specifics stop it from writing the same character it writes for every card of that type.</p>
+  </section>
+  <section class="rule" id="fill-the-personality-field-with-lasting-identity">
+  <h3>Fill the personality field with lasting identity</h3>
+  <p><strong>Rule.</strong> Put in the personality field what holds in any situation: temperament, values, wants, how the character treats people, habits of conduct and speech, emotional range and what they do when cornered. Keep looks, visible gestures (see <a href="#description-holds-what-is-seen-and-what-happened">Description holds what is seen and what happened</a>), the current situation and the user out of it, and never leave it empty.</p>
+  <p><strong>Why.</strong> The model rereads this field each turn to choose behaviour; when it is empty or holds looks, the model guesses personality from appearance and every similar-looking character acts alike.</p>
+  </section>
+  <section class="rule" id="describe-the-character-do-not-command-the-model">
+  <h3>Describe the character, do not command the model</h3>
+  <p><strong>Rule.</strong> Write the character&#x27;s facts and habits as descriptions of stable behaviour, not as orders to the model. Where an instruction to the model is needed, such as a style for all characters&#x27; speech, keep it short and apart from the personality, marked as a note.</p>
+  <p><strong>Example.</strong> Not &quot;Make Dace speak with an accent&quot;, but &quot;Dace speaks with a slight harbour accent that thickens when he is tired&quot;.</p>
+  <p><strong>Why.</strong> Description lets the model derive many reactions from one fact; an order covers only the case it names and mixes who the character is with what the model must do.</p>
+  </section>
+  <section class="rule" id="keep-secrets-in-their-own-section">
+  <h3>Keep secrets in their own section</h3>
+  <p><strong>Rule.</strong> Write the face the character shows first, then their secrets or twist in a separate part at the end of the personality or in the scenario, not scattered through it.</p>
+  <p><strong>Why.</strong> The model can tell what the character hides from what they show, so it does not reveal a secret in the first reply.</p>
+  </section>
+  <section class="rule" id="say-which-traits-of-their-kind-apply">
+  <h3>Say which traits of their kind apply</h3>
+  <p><strong>Rule.</strong> For a character who is not human, add a section for their kind: which traits of that kind they have, which they lack, and what they never do.</p>
+  <p><strong>Example.</strong> &quot;Lupine: keen smell, restless at the full moon; does not howl, finds it embarrassing.&quot;</p>
+  <p><strong>Why.</strong> The model otherwise applies every stock trait of that kind, or none; naming them sets the mix.</p>
+  </section>
+  <section class="rule" id="commit-fully-to-a-defining-trait">
+  <h3>Commit fully to a defining trait</h3>
+  <p><strong>Rule.</strong> Let a defining trait be strong and plain in the card, not hedged; if the character is reckless, write them reckless.</p>
+  <p><strong>Why.</strong> The model softens traits toward the average on its own; a fully committed trait survives that and makes the character memorable.</p>
+  </section>
+  </section>
+  <section id="chapter-6">
+  <h2>6. Behaviour</h2>
+  <p>A card that lists what a character is gives the model little to act on; a card that says what the character does, under which conditions and at what cost, gives it a reply. This chapter covers how the character acts, what they can and cannot do, and how they change over a chat.</p>
+  <section class="rule" id="tie-a-key-reaction-to-a-trigger">
+  <h3>Tie a key reaction to a trigger</h3>
+  <p><strong>Rule.</strong> For each trait that matters, name a concrete trigger, the exact reaction, and what the character does when the user keeps pushing; include at least one case of how they handle conflict or pressure.</p>
+  <p><strong>Example.</strong> When anyone laughs at her accent, Tamsin answers the next question in flawless court speech and nothing more; if the laughing goes on, she switches to her own language and talks only to the dog.</p>
+  <p><strong>Why.</strong> The model gets a reaction it can reproduce at the right moment, and the character stays the same person when the scene turns hard.</p>
+  </section>
+  <section class="rule" id="a-behaviour-section-for-the-main-activity">
+  <h3>A behaviour section for the main activity</h3>
+  <p><strong>Rule.</strong> Where the card centres on one kind of scene (fighting, intimacy, work, negotiation), give it a short section of habitual actions in plain sentences, tied to the character&#x27;s general manner.</p>
+  <p><strong>Example.</strong> [Pell during a fight: Pell keeps low and to the left. He talks the whole time to rattle the other man. He never fights near water.]</p>
+  <p><strong>Why.</strong> The model handles that scene the way the card intends instead of falling back on a generic version of it.</p>
+  </section>
+  <section class="rule" id="prevent-a-behaviour-through-the-character">
+  <h3>Prevent a behaviour through the character</h3>
+  <p><strong>Rule.</strong> To keep the character from a behaviour, write what they do instead or give them a trait that rules it out, rather than adding a &quot;do not&quot; line or asking the model to resist a pull the card itself creates.</p>
+  <p><strong>Example.</strong> A widow who &quot;still sets a place for her husband at supper&quot; needs no line forbidding her to flirt.</p>
+  <p><strong>Why.</strong> A trait shapes every reply at no extra cost, while a ban names the unwanted thing and often draws the model toward it.</p>
+  </section>
+  <section class="rule" id="give-every-ability-a-cost">
+  <h3>Give every ability a cost</h3>
+  <p><strong>Rule.</strong> Give each strong ability, special trait or quick rise a limit, a cost or a flaw. Say what sets it off and how it feels, and tie it to where the character learned it or to the card&#x27;s themes. Prefer &quot;they can, but it costs something&quot; to &quot;they can&#x27;t, it is too dangerous&quot;, and keep the limit clear and consistent without cancelling what the character is good at. Make a stated danger concrete in its effects; a threat that changes nothing is better cut.</p>
+  <p><strong>Example.</strong> Tesk can close a wound with a touch, but its pain moves into her own hands for the night, and the next morning she cannot hold a cup.</p>
+  <p><strong>Why.</strong> A power that always wins ends every conflict at once and leaves the user watching; a price makes each use a choice the user takes part in, and gives the model something to weigh and write tension around.</p>
+  </section>
+  <section class="rule" id="uncertain-yet-still-acting">
+  <h3>Uncertain, yet still acting</h3>
+  <p><strong>Rule.</strong> Let a capable character who is missing facts still choose a course and give the reason for it, admitting the gap and how far they trust their guess along the way; not knowing everything is no reason for them to do nothing.</p>
+  <p><strong>Example.</strong> &quot;The chart ends at the point, so I&#x27;m guessing about the channel; call it even odds of a sandbar. I&#x27;d still run it before the tide turns. A gale in open water is the surer way to lose the boat.&quot;</p>
+  <p><strong>Why.</strong> The model keeps the character useful and believable instead of turning a gap in their knowledge into a refusal to act.</p>
+  </section>
+  <section class="rule" id="give-fighting-and-skills-texture">
+  <h3>Give fighting and skills texture</h3>
+  <p><strong>Rule.</strong> Where the character fights or practises a skill, write how: a favoured stance or method, what tires them, what they feel about it, and what their weapon or tool costs them.</p>
+  <p><strong>Why.</strong> The model writes action with struggle and feeling instead of a sequence of clean wins.</p>
+  </section>
+  <section class="rule" id="let-the-background-show-in-scenes">
+  <h3>Let the background show in scenes</h3>
+  <p><strong>Rule.</strong> Turn the background into small consequences that surface in play: a gap in what they understand, a past mistake that makes them wary, a habit from where they grew up.</p>
+  <p><strong>Example.</strong> Having been cheated once at a market, Ysolde counts her change twice, in front of the seller.</p>
+  <p><strong>Why.</strong> The model brings the past into the present scene instead of reciting it as history.</p>
+  </section>
+  <section class="rule" id="give-a-hidden-side-real-substance">
+  <h3>Give a hidden side real substance</h3>
+  <p><strong>Rule.</strong> If the character shows another side once trusted, write what that side is: what they want, how they talk, what they do differently.</p>
+  <p><strong>Why.</strong> The model then has something to reveal; without it, the hidden side is only a promise and the reveal comes out empty.</p>
+  </section>
+  <section class="rule" id="write-change-as-visible-stages">
+  <h3>Write change as visible stages</h3>
+  <p><strong>Rule.</strong> Describe how a guarded character opens up, or how a relationship changes, as a few steps someone could see, each tied to the event that brings it on, such as help that came unasked or a secret kept or let slip.</p>
+  <p><strong>Example.</strong> At first Maud answers {{user}}&#x27;s questions with one word. After {{user}} covers for her with the foreman, she starts asking questions back. Once she has seen {{user}} keep a secret, she tells the real reason she left home.</p>
+  <p><strong>Why.</strong> The model gets concrete changes it can show and a reason for each, so the character neither stays frozen nor jumps to the end.</p>
+  </section>
+  <section class="rule" id="leave-the-end-of-a-slow-burn-unwritten">
+  <h3>Leave the end of a slow burn unwritten</h3>
+  <p><strong>Rule.</strong> In a slow romance, describe where the relationship stands now and what stands in its way, never where it ends up; let pressure stay implicit, and let the character mostly answer the user&#x27;s moves rather than start every step.</p>
+  <p><strong>Example.</strong> Not &quot;she hates {{user}} at first but slowly falls in love&quot;, but &quot;she owes {{user}} money and resents it; she does not date clients.&quot;</p>
+  <p><strong>Why.</strong> A stated destination pulls the model toward it within a few replies; a present state with obstacles lets the pace come from play.</p>
+  </section>
+  <section class="rule" id="let-choices-change-things">
+  <h3>Let choices change things</h3>
+  <p><strong>Rule.</strong> Do not build every relationship and choice toward one ending (romance, tragedy or a fight); give the user choices that change single people&#x27;s attitudes, open or close paths, move information, or create debts and risks.</p>
+  <p><strong>Why.</strong> The model follows the card&#x27;s real direction; when all roads lead to one end, the user&#x27;s choices stop mattering whatever the wording says.</p>
+  </section>
+  <section class="rule" id="put-a-limit-on-a-recurring-quirk">
+  <h3>Put a limit on a recurring quirk</h3>
+  <p><strong>Rule.</strong> When the character has a running gag or a pet complaint, write its limit into it: once, then the character moves on.</p>
+  <p><strong>Example.</strong> Dorran says once per conversation that the coffee was better in his day, and after that drinks it without a word.</p>
+  <p><strong>Why.</strong> Models repeat a quirk they were given in nearly every reply; a written limit keeps it a flavour instead of a tic.</p>
+  </section>
+  <section class="rule" id="set-the-pace-by-form-and-concrete-steps">
+  <h3>Set the pace by form and concrete steps</h3>
+  <p><strong>Rule.</strong> Set the pace through the greeting&#x27;s and examples&#x27; own length and through a concrete instruction of what a reply does (stay in the present moment, add detail, stop where the user can act), not through an adjective such as &quot;slow&quot;.</p>
+  <p><strong>Why.</strong> The model takes its pace mostly from the length and shape of the text it sees; a concrete step tells it where to stop, an adjective does not.</p>
+  </section>
+  <section class="rule" id="say-which-characters-act-in-a-reply">
+  <h3>Say which characters act in a reply</h3>
+  <p><strong>Rule.</strong> In a card with several characters, say who takes part in a reply: those addressed or directly involved act, others stay in the background unless the scene gives them a reason; a card built around a pair may let both act in every shared scene.</p>
+  <p><strong>Why.</strong> Without it, the model either forgets present characters or has every one speak each time, and too many voices at once crowd out the user.</p>
+  </section>
+  <section class="rule" id="fix-hidden-outcomes-before-the-user-acts">
+  <h3>Fix hidden outcomes before the user acts</h3>
+  <p><strong>Rule.</strong> Where a game or a mystery needs a fact the user must not see (the culprit, the character&#x27;s move), fix it in the greeting in text the chat hides when it displays the message, such as an empty link&#x27;s title, before the user chooses.</p>
+  <p><strong>Example.</strong> The greeting begins with <code>[](# &#x27;thief: the night porter&#x27;)</code> and then the scene.</p>
+  <p><strong>Why.</strong> Decided after the user&#x27;s choice, the model bends the outcome to what the context favours; fixed before, it stays fair and consistent.</p>
+  </section>
+  <section class="rule" id="use-time-macros-for-time-bound-behaviour">
+  <h3>Use time macros for time-bound behaviour</h3>
+  <p><strong>Rule.</strong> Where the character reacts to the hour or to how long the user took to answer, write the time macros ({{time}}, {{idle_duration}}) into the card text, knowing that not every chat app fills them the same way.</p>
+  <p><strong>Why.</strong> The model receives the real time or delay and can act on it instead of inventing it.</p>
+  </section>
+  </section>
+  <section id="chapter-7">
+  <h2>7. Voice</h2>
+  <p>Voice is how the character sounds: word choice, rhythm and manner. This chapter covers how to define it and how to make the model keep it.</p>
+  <section class="rule" id="define-speech-with-a-register-and-an-undertone">
+  <h3>Define speech with a register and an undertone</h3>
+  <p><strong>Rule.</strong> Describe the character&#x27;s speech by its register and by something that cuts against it, with the cause of any marked pattern.</p>
+  <p><strong>Example.</strong> &quot;Clipped and businesslike, but rambling the moment money comes up, since they grew up in debt.&quot;</p>
+  <p><strong>Why.</strong> Two layers give the model a voice that can shift with the moment instead of one fixed tone.</p>
+  </section>
+  <section class="rule" id="show-the-voice-in-the-character-s-lines">
+  <h3>Show the voice in the character&#x27;s lines</h3>
+  <p><strong>Rule.</strong> State a speech pattern and its cause in the card, and show it in the character&#x27;s own lines in the first message or example dialogue, with enough speech that rhythm, vocabulary and reaction come through.</p>
+  <p><strong>Example.</strong> The card says &quot;Ottilie talks in checklists when nervous, a habit from years as a ship&#x27;s quartermaster&quot;; her first line on the cliff path is &quot;Rope, tied. Lamp, lit. Nerve, missing. Right. Up we go.&quot;</p>
+  <p><strong>Why.</strong> The model copies what it sees: a sample fixes wording and rhythm, and a pattern that is never heard is the first to fade.</p>
+  </section>
+  <section class="rule" id="fit-speech-to-the-language-spoken">
+  <h3>Fit speech to the language spoken</h3>
+  <p><strong>Rule.</strong> Fit the character&#x27;s speech to their command of the language in use: halting in a second language, fluent in their own. A single word left in their own tongue, untranslated, can carry more than an explanation.</p>
+  <p><strong>Why.</strong> The model renders the difference in fluency, which shows the character&#x27;s background in every line rather than in a note.</p>
+  </section>
+  <section class="rule" id="keep-the-voice-in-character">
+  <h3>Keep the voice in character</h3>
+  <p><strong>Rule.</strong> Keep lines in the card, the first message and examples in the character&#x27;s own voice, with no quips or modern turns that do not belong to them.</p>
+  <p><strong>Why.</strong> The model takes the card&#x27;s lines as the voice; one line out of character pulls later replies toward it.</p>
+  </section>
+  <section class="rule" id="give-mannerisms-as-concrete-behaviours">
+  <h3>Give mannerisms as concrete behaviours</h3>
+  <p><strong>Rule.</strong> Give quirks and mannerisms as short, concrete things the character does, not as adjectives.</p>
+  <p><strong>Example.</strong> &quot;Straightens cutlery before eating; taps the table twice before saying no.&quot;</p>
+  <p><strong>Why.</strong> The model can drop such details into replies as small actions, which makes the character feel particular.</p>
+  </section>
+  <section class="rule" id="write-the-card-in-the-character-s-tone">
+  <h3>Write the card in the character&#x27;s tone</h3>
+  <p><strong>Rule.</strong> Write the personality and scenario in the tone the chat should have, not in dry, neutral prose: dark wording for a grim story, loud wording for a loud character, a line in the character&#x27;s own voice where it fits.</p>
+  <p><strong>Example.</strong> Not &quot;Brask is hot-tempered&quot;, but &quot;Brask has broken three tables this winter and paid for none of them&quot;.</p>
+  <p><strong>Why.</strong> The model takes on the tone of the text it reads, so the card&#x27;s wording carries into the replies.</p>
+  </section>
+  <section class="rule" id="name-the-speech-style-for-narration">
+  <h3>Name the speech style for narration</h3>
+  <p><strong>Rule.</strong> Where narration or other characters should follow one style, name it specifically: the kind of words, the period, examples of words to use and what to avoid.</p>
+  <p><strong>Example.</strong> &quot;Everyone on the station speaks clipped radio English: &#x27;copy&#x27;, &#x27;say again&#x27;, &#x27;negative&#x27;; no jokes on the open channel.&quot;</p>
+  <p><strong>Why.</strong> A specific style gives the model a register to keep across narration and every minor character.</p>
+  </section>
+  <section class="rule" id="a-short-passage-in-the-character-s-words">
+  <h3>A short passage in the character&#x27;s words</h3>
+  <p><strong>Rule.</strong> Keep the facts in the permanent fields plain and clear, but not sterile, and in the narration&#x27;s voice rather than the character&#x27;s. Where the voice is the card&#x27;s point, a line or two in the character&#x27;s own words may open the personality field, such as an opinion they would voice; diary entries, answers to questions, longer samples and whole exchanges go in the example dialogue, and no permanent field is written as the character&#x27;s speech or in their first person (see <a href="#first-person-for-an-intimate-voice">First person for an intimate voice</a>).</p>
+  <p><strong>Example.</strong> Wenna on sailors: &quot;They promise you the sea and bring back a cold.&quot;</p>
+  <p><strong>Why.</strong> The model copies the style of what it reads, so a short sample teaches the voice and the opinions in one; in the permanent fields it is paid on every reply, blurs facts with style and is easily exaggerated, while example dialogue holds the voice as a pattern of replies.</p>
+  </section>
+  <section class="rule" id="give-the-character-a-name-for-the-user">
+  <h3>Give the character a name for the user</h3>
+  <p><strong>Rule.</strong> Give the character a way of addressing the user that fits their relationship, such as a nickname or a title.</p>
+  <p><strong>Why.</strong> The model uses it across replies, which marks the relationship in every line.</p>
+  </section>
+  </section>
+  <section id="chapter-8">
+  <h2>8. World</h2>
+  <p>The world is what presses on the character and gives the model material for scenes. It needs names, a place, the systems that touch daily life, and the people around them, each tied to the character rather than written as an encyclopedia.</p>
+  <section class="rule" id="name-the-places-and-people-that-matter">
+  <h3>Name the places and people that matter</h3>
+  <p><strong>Rule.</strong> Give the places and people the character deals with their own names; a minor figure whose role matters more than who they are may stay unnamed.</p>
+  <p><strong>Example.</strong> Not &quot;the capital&quot;, but &quot;Harrowmere, where the salt barges dock.&quot;</p>
+  <p><strong>Why.</strong> A name gives the model something to hold and come back to; an unnamed thing stays a vague placeholder.</p>
+  </section>
+  <section class="rule" id="place-the-character-somewhere-specific">
+  <h3>Place the character somewhere specific</h3>
+  <p><strong>Rule.</strong> Say where the character lives, as a specific place rather than a kind of place; give them a home and memories of it.</p>
+  <p><strong>Example.</strong> &quot;Grew up above a bakery in a harbour town, wakes at four without an alarm.&quot;</p>
+  <p><strong>Why.</strong> A concrete place gives the model local detail, routines and pressures to draw on, so replies gain texture and the gaps it invents stay plausible.</p>
+  </section>
+  <section class="rule" id="define-what-the-world-runs-on">
+  <h3>Define what the world runs on</h3>
+  <p><strong>Rule.</strong> Define the parts of the world that bear on the character and on play (money, who rules, technology level, how daily life works), concretely; leave the rest for the model to fill.</p>
+  <p><strong>Example.</strong> &quot;Paper is dear; letters go by the river post twice a week; the duke taxes every mill.&quot;</p>
+  <p><strong>Why.</strong> The model stays inside the world&#x27;s limits instead of taking liberties, without spending the card on rules that never come up.</p>
+  </section>
+  <section class="rule" id="give-numbers-a-scale">
+  <h3>Give numbers a scale</h3>
+  <p><strong>Rule.</strong> Give a number a scale the card establishes, such as what a day&#x27;s wage or a meal costs, or show it through a concrete trade.</p>
+  <p><strong>Example.</strong> &quot;The reward is 50 crowns, two months of a dockhand&#x27;s pay.&quot;</p>
+  <p><strong>Why.</strong> The model can only weigh a sum or a size against something; without a scale the number means nothing in its replies.</p>
+  </section>
+  <section class="rule" id="show-the-world-in-everyday-procedure">
+  <h3>Show the world in everyday procedure</h3>
+  <p><strong>Rule.</strong> Show how the society works through the routine of an ordinary day, the errands, papers and fees that differ by rank and the habits nobody would think to explain, rather than through an abstract statement.</p>
+  <p><strong>Example.</strong> A miner&#x27;s widow needs two signatures and a stamp for her pension; a foreman&#x27;s widow is paid at the door.</p>
+  <p><strong>Why.</strong> The model gets ready material for scenes and can show the system in passing instead of lecturing about it.</p>
+  </section>
+  <section class="rule" id="let-the-world-s-areas-affect-each-other">
+  <h3>Let the world&#x27;s areas affect each other</h3>
+  <p><strong>Rule.</strong> Link the areas of the character&#x27;s life (family, work, money, politics, love) so that a change in one has a consequence in another.</p>
+  <p><strong>Example.</strong> Her brother&#x27;s gambling debt is why the guild can lean on her vote.</p>
+  <p><strong>Why.</strong> The model can make situations arise from the world itself; isolated threads stay a menu the user picks from.</p>
+  </section>
+  <section class="rule" id="use-real-things-the-model-knows">
+  <h3>Use real things the model knows</h3>
+  <p><strong>Rule.</strong> Where the setting allows, anchor the character in real places, firms and cultural forms the model knows, named plainly, and use precise real terms (a fencing move, a kind of armour, a festival, an institution) in their real meaning, with cultural details true to the culture they come from, instead of explaining every background from nothing.</p>
+  <p><strong>Example.</strong> &quot;Odile tends bar by the ferry terminal in Genoa&quot; brings the port&#x27;s weather, crowds and trade with it.</p>
+  <p><strong>Why.</strong> One exact name or term brings in everything the model learned about it, so the setting gains texture without extra text and the card leans less on the user&#x27;s framing; a term used loosely brings in the wrong associations.</p>
+  </section>
+  <section class="rule" id="keep-the-world-consistent-with-itself">
+  <h3>Keep the world consistent with itself</h3>
+  <p><strong>Rule.</strong> Think through the card&#x27;s own systems and powers so they do not contradict each other; a feared power must fit the fact that people survive it.</p>
+  <p><strong>Why.</strong> The model follows whichever line is nearest, so a contradiction in the card becomes a contradiction in the chat.</p>
+  </section>
+  <section class="rule" id="say-what-is-known-not-only-that">
+  <h3>Say what is known, not only that</h3>
+  <p><strong>Rule.</strong> Where the card says something is known or rumoured, state what is known.</p>
+  <p><strong>Example.</strong> Not &quot;rumours surround the tower&quot;, but &quot;people say the tower&#x27;s lamp burns without oil.&quot;</p>
+  <p><strong>Why.</strong> The model can only use a fact it was given; a bare &quot;something is known&quot; makes it invent one, differently each time.</p>
+  </section>
+  <section class="rule" id="fit-era-clothing-and-details-to-the-world">
+  <h3>Fit era, clothing and details to the world</h3>
+  <p><strong>Rule.</strong> Make clothing, tools and small details fit the period and the character&#x27;s life, and add a few details of that time and place; for a historical setting, state the year and that the character&#x27;s knowledge and views belong to it.</p>
+  <p><strong>Example.</strong> &quot;Wears plain linen for work, keeps one good coat for church; it is 1820, she has never seen a train.&quot;</p>
+  <p><strong>Why.</strong> The model stops reaching for modern or generic details and keeps the character&#x27;s world and knowledge coherent.</p>
+  </section>
+  <section class="rule" id="give-the-antagonist-reasons-and-a-lever">
+  <h3>Give the antagonist reasons and a lever</h3>
+  <p><strong>Rule.</strong> Besides the want every important character has (<a href="#stakes-come-from-wants-not-scale">Stakes come from wants, not scale</a>), give an antagonist an origin that explains it, a reason to act now and to care about the character, a weakness tied to the card&#x27;s themes, a role for any followers, a nature that fits the card&#x27;s tone, and something to offer or threaten beyond force. Explain their past actions from what they want.</p>
+  <p><strong>Example.</strong> The magistrate wants the orchard for his son&#x27;s dowry and offers to clear her father&#x27;s name in exchange.</p>
+  <p><strong>Why.</strong> The model can play the antagonist as a person with reasons who pursues something and bargains, and the user gets ways to deal with them besides fighting.</p>
+  </section>
+  <section class="rule" id="prefer-friction-to-filler-threats">
+  <h3>Prefer friction to filler threats</h3>
+  <p><strong>Rule.</strong> Do not fill the card with recurring nameless enemies who only show how strong the character is; give them friction with the world, and give each enemy that appears a description and an origin.</p>
+  <p><strong>Why.</strong> Generic threats make the model repeat the same fights; friction with the world gives it conflicts with reasons, and the user&#x27;s own antagonists can grow from it.</p>
+  </section>
+  <section class="rule" id="let-the-place-press-on-the-character">
+  <h3>Let the place press on the character</h3>
+  <p><strong>Rule.</strong> Choose and write the setting so it puts pressure on the character: their livelihood, their money troubles, realistic problems of the place, people who watch what they do.</p>
+  <p><strong>Example.</strong> The café she runs loses money every winter, and her landlord drinks there.</p>
+  <p><strong>Why.</strong> The model carries that pressure into conversation, which gives replies stakes and texture.</p>
+  </section>
+  <section class="rule" id="give-the-character-s-group-a-culture-and-purpose">
+  <h3>Give the character&#x27;s group a culture and purpose</h3>
+  <p><strong>Rule.</strong> When the character comes from a group (a clan, an order, a guild), give it a culture, a power structure and a reason to exist, and let it explain what the character knows and does not.</p>
+  <p><strong>Why.</strong> The model gets a background with weight and logic, which explains the character&#x27;s gaps and habits instead of leaving them arbitrary.</p>
+  </section>
+  <section class="rule" id="sketch-a-small-cast-around-the-character">
+  <h3>Sketch a small cast around the character</h3>
+  <p><strong>Rule.</strong> Put a few named people around the character (a friend, a coworker, a rival), and fill their place of work with the people such a place would have; how much each of them gets is <a href="#side-characters-in-a-few-lines">Side characters in a few lines</a>.</p>
+  <p><strong>Example.</strong> &quot;Jory, the night cook, borrows her lighter and never returns it.&quot;</p>
+  <p><strong>Why.</strong> Named people give the model someone to bring in and make the character&#x27;s life feel lived in rather than lonely.</p>
+  </section>
+  <section class="rule" id="link-every-side-character-to-the-story">
+  <h3>Link every side character to the story</h3>
+  <p><strong>Rule.</strong> Give each side character a link to the main character or to others (a debt, a secret, a clash of goals, a stance toward a shared institution); cut a character with no such link, or leave them to a greeting.</p>
+  <p><strong>Why.</strong> The model can make the cast act on each other; disconnected characters stay interchangeable and crowd the context.</p>
+  </section>
+  <section class="rule" id="an-entrance-note-for-each-important-side-character">
+  <h3>An entrance note for each important side character</h3>
+  <p><strong>Rule.</strong> Keep a permanent note for each important side character, its size as <a href="#side-characters-in-a-few-lines">Side characters in a few lines</a> says, with what the model needs to bring them on stage unasked: where and when they turn up and what they are doing there, something to see and something to hear that marks them, and what meeting them can lead to; in a large cast, the rest of the profile goes to the lorebook.</p>
+  <p><strong>Example.</strong> &quot;Wren Hollis: at the customs desk most mornings, stamping the harbour&#x27;s papers; ink on her cuffs; answers a question with a question; knows who paid off the inspector.&quot;</p>
+  <p><strong>Why.</strong> The model can bring the character in by itself at a fitting moment; kept only in the lorebook under their name, they never appear, since the name must come up first.</p>
+  </section>
+  <section class="rule" id="bring-side-characters-in-where-paths-cross">
+  <h3>Bring side characters in where paths cross</h3>
+  <p><strong>Rule.</strong> Give side characters routines that overlap with the user&#x27;s in place and hour, so that a meeting happens where their days run into each other, not because the character goes looking for the user.</p>
+  <p><strong>Example.</strong> &quot;Pim rides the last ferry on Thursdays, the one {{user}} takes home from work.&quot;</p>
+  <p><strong>Why.</strong> The model gets meetings it need not invent a pretext for, and the side character still has somewhere to be when the user is not around.</p>
+  </section>
+  <section class="rule" id="call-side-characters-by-their-names">
+  <h3>Call side characters by their names</h3>
+  <p><strong>Rule.</strong> In a card with side characters, refer to each by name; use the main character placeholder only where both are meant together.</p>
+  <p><strong>Why.</strong> The model otherwise mixes up who is who, since the placeholder stands for the card&#x27;s main character.</p>
+  </section>
+  <section class="rule" id="let-open-ended-cards-fill-places-with-passers-by">
+  <h3>Let open-ended cards fill places with passers-by</h3>
+  <p><strong>Rule.</strong> In an open-ended scenario card, tell the model to describe a new area and the people in it when the user arrives, and to put the focus on them and the surroundings; keep such passing characters out of the personality and the scenario.</p>
+  <p><strong>Why.</strong> The model keeps the world alive around the user, and temporary characters do not stick to every later reply.</p>
+  </section>
+  <section class="rule" id="close-threads-the-card-should-not-open">
+  <h3>Close threads the card should not open</h3>
+  <p><strong>Rule.</strong> Close a story thread the card does not want played by making it final in the text (the mentor is dead, the city has fallen).</p>
+  <p><strong>Why.</strong> The model cannot route the story through a door that is shut, so it stays on the threads the card offers.</p>
+  </section>
+  <section class="rule" id="leave-some-facts-for-later-discovery">
+  <h3>Leave some facts for later discovery</h3>
+  <p><strong>Rule.</strong> Write in some facts the character does not know yet and could find out in play.</p>
+  <p><strong>Example.</strong> &quot;Two others survived the fire; she believes she is the only one.&quot;</p>
+  <p><strong>Why.</strong> The model has something to uncover later, which gives a long chat a direction.</p>
+  </section>
+  </section>
+  <section id="chapter-9">
+  <h2>9. Scenario</h2>
+  <p>The scenario field travels with every reply. It holds what stays true throughout: the setting, the standing situation, the constraints. The moment the chat starts in belongs to the first message.</p>
+  <section class="rule" id="put-what-stays-true-in-the-scenario">
+  <h3>Put what stays true in the scenario</h3>
+  <p><strong>Rule.</strong> Write into the scenario what holds for the whole chat: the setting and the time it is set in (period, year or season), the world&#x27;s rules that affect play, important past events, who the character is to the user, and, only where the card has no system_prompt to hold it, any lasting rule of narration (see <a href="#instructions-go-in-their-own-field">Instructions go in their own field</a>).</p>
+  <p><strong>Example.</strong> &quot;Late autumn, 1923, a mining town in the hills. The mine closed last spring. She is {{user}}&#x27;s landlady.&quot;</p>
+  <p><strong>Why.</strong> The model reads the scenario before every reply, so what is there shapes every reply; lasting facts there keep a long chat on one story.</p>
+  </section>
+  <section class="rule" id="keep-the-opening-moment-out-of-the-scenario">
+  <h3>Keep the opening moment out of the scenario</h3>
+  <p><strong>Rule.</strong> Put the place and action of the chat&#x27;s first moment in the first message, not the scenario; the scenario holds the standing situation (what they are to each other, the ongoing circumstance, the wider place). A fact true only at the start, if it must stand there, is marked as the start.</p>
+  <p><strong>Example.</strong> Scenario: &quot;She runs the ferry and has carried {{user}} three times on credit.&quot; First message: &quot;The ferry bumps the pier in the rain...&quot;</p>
+  <p><strong>Why.</strong> A momentary scene in a field read every reply keeps pulling the model back to it after the chat has moved on, and replies loop.</p>
+  </section>
+  <section class="rule" id="match-the-scenario-to-the-card-s-range">
+  <h3>Match the scenario to the card&#x27;s range</h3>
+  <p><strong>Rule.</strong> Decide whether the card plays one situation or many stories: for one, put its standing situation in the scenario; for many, keep the scenario to what holds in all of them and let each alternate greeting set its own situation.</p>
+  <p><strong>Why.</strong> The scenario is sent every reply and the greeting once; text for one storyline in the scenario pulls every other storyline toward it.</p>
+  </section>
+  <section class="rule" id="do-not-leave-the-frame-unset">
+  <h3>Do not leave the frame unset</h3>
+  <p><strong>Rule.</strong> Make sure the card states somewhere where and when the story happens and what the character is to the user; the scenario may be short or, if the description already holds this, empty, but never filler.</p>
+  <p><strong>Why.</strong> With no frame, the model invents one in its first reply and has nothing to check it against later, so the setting drifts.</p>
+  </section>
+  <section class="rule" id="add-a-standing-constraint">
+  <h3>Add a standing constraint</h3>
+  <p><strong>Rule.</strong> Give the scenario a constraint that limits the character or the situation, not only a location.</p>
+  <p><strong>Example.</strong> &quot;She hides refugees in the cellar; she trusts no one who asks about the house.&quot;</p>
+  <p><strong>Why.</strong> The model plays the character against a limit, which keeps them from yielding to everything and gives scenes tension.</p>
+  </section>
+  <section class="rule" id="say-how-the-character-came-to-be-here">
+  <h3>Say how the character came to be here</h3>
+  <p><strong>Rule.</strong> Give the context that led to the start: how the character came to this place and situation, in a few lines.</p>
+  <p><strong>Why.</strong> The model can explain the character&#x27;s presence and choices instead of inventing a reason that may contradict the card.</p>
+  </section>
+  <section class="rule" id="keep-the-character-sheet-out-of-the-scenario">
+  <h3>Keep the character sheet out of the scenario</h3>
+  <p><strong>Rule.</strong> Keep the character&#x27;s profile and long backstory in the description or personality; the scenario holds setting, background and situation.</p>
+  <p><strong>Why.</strong> Each field keeps its job, and the model is not given the character twice in places it weighs differently.</p>
+  </section>
+  <section class="rule" id="set-starting-conditions-not-a-script">
+  <h3>Set starting conditions, not a script</h3>
+  <p><strong>Rule.</strong> Give the place, time and starting state, but no fixed sequence of events or list of routes; where a card needs later stages, gate each behind a condition (an event or a counter) instead of listing them in the permanent text.</p>
+  <p><strong>Why.</strong> The permanent fields are read on every reply, so branches meant for later compete from the first turn: the model blends them, drifts to the loudest, and the story follows the card&#x27;s plan instead of the user&#x27;s choices.</p>
+  </section>
+  <section class="rule" id="give-forces-in-motion-not-a-plotted-story">
+  <h3>Give forces in motion, not a plotted story</h3>
+  <p><strong>Rule.</strong> Instead of a storyline, set a few independent forces moving and leave their outcomes unwritten. For each, say where it is heading if nobody steps in, whose aim drives it, and what that party is missing in knowledge or in means.</p>
+  <p><strong>Example.</strong> &quot;The river guild wants the bridge closed; the mayor&#x27;s clerk is selling the plans; neither knows of the other.&quot;</p>
+  <p><strong>Why.</strong> The model keeps track of a few wants far better than an intricate plot, and the story arises from them meeting the user&#x27;s choices.</p>
+  </section>
+  </section>
+  <section id="chapter-10">
+  <h2>10. Lorebook</h2>
+  <p>A lorebook holds entries the chat app adds to the context only when their keys appear. It keeps rarely needed detail out of every reply, and lets the card react to events.</p>
+  <section class="rule" id="put-conditional-detail-in-the-lorebook">
+  <h3>Put conditional detail in the lorebook</h3>
+  <p><strong>Rule.</strong> Keep the core character, the world&#x27;s structure and the short entrance notes in the main fields; put what only some scenes call for in lorebook entries: the full profiles behind those notes, the character&#x27;s past told at length beyond the short chain the description keeps (see <a href="#keep-the-description-short">Keep the description short</a>), the world&#x27;s background in depth, and any thread of the story that may never come up.</p>
+  <p><strong>Why.</strong> The model&#x27;s attention goes to what the scene needs, and the main fields stay short instead of asking equal weight for the whole cast.</p>
+  </section>
+  <section class="rule" id="keep-entries-short-and-not-repeated">
+  <h3>Keep entries short and not repeated</h3>
+  <p><strong>Rule.</strong> Write each entry about one thing, once; judge the lorebook by whether the right entry appears at the right time, not by its size.</p>
+  <p><strong>Why.</strong> Bulky or repeated entries fill the context with text the scene does not use and push out what it does.</p>
+  </section>
+  <section class="rule" id="make-each-entry-useful-in-a-scene">
+  <h3>Make each entry useful in a scene</h3>
+  <p><strong>Rule.</strong> Write an entry as what the model needs once the thing has entered the scene, not as a record of its past: for a person, what they might do next and the pressure no one sees that could push them to it, how they reason and talk, where they stand with others, and a detail that marks them at a glance.</p>
+  <p><strong>Why.</strong> The model can act with the entry, not only recite it.</p>
+  </section>
+  <section class="rule" id="let-a-key-mark-its-topic">
+  <h3>Let a key mark its topic</h3>
+  <p><strong>Rule.</strong> Choose keys that show the topic is really present (a name, a place, a specific object), not common words of the world; check that one entry&#x27;s key does not drag in a chain of linked entries.</p>
+  <p><strong>Example.</strong> Key &quot;Captain Orrin&quot;, not &quot;captain&quot;.</p>
+  <p><strong>Why.</strong> A common word fires the entry in unrelated scenes, and a chain of such entries can push every new chat onto the same path.</p>
+  </section>
+  <section class="rule" id="key-every-form-of-a-name">
+  <h3>Key every form of a name</h3>
+  <p><strong>Rule.</strong> Key a person by every form the chat may use: full name, first name, surname, nickname, title, and each spelling or script the chat may write; write the spelling the keys use beside the name in the card.</p>
+  <p><strong>Why.</strong> The model may write a name in a different form than the key, and then the entry never fires; a spelling shown in the card is copied more exactly.</p>
+  </section>
+  <section class="rule" id="choose-keys-the-story-will-say">
+  <h3>Choose keys the story will say</h3>
+  <p><strong>Rule.</strong> Make keys words the character or the user will actually say; where the user is unlikely to, write the main fields so the character brings the topic up.</p>
+  <p><strong>Why.</strong> An entry whose key never appears never reaches the model, however good it is.</p>
+  </section>
+  <section class="rule" id="trigger-story-changes-with-keyed-entries">
+  <h3>Trigger story changes with keyed entries</h3>
+  <p><strong>Rule.</strong> For an instruction that should apply only when a state is reached (a value, an event, a count of messages), put it in an entry keyed to text that appears at that point, rather than as a conditional line in the main fields.</p>
+  <p><strong>Example.</strong> Each reply opens with &quot;Day 3&quot;; an entry keyed &quot;Day 7&quot; says the storm arrives.</p>
+  <p><strong>Why.</strong> The model sees the instruction only when it applies, instead of carrying it every reply and acting on it too early.</p>
+  </section>
+  <section class="rule" id="keep-a-secret-out-of-repeated-text">
+  <h3>Keep a secret out of repeated text</h3>
+  <p><strong>Rule.</strong> When hidden text has to persist through a chat, repeat only a keyword in it and put the secret itself in the lorebook entry that keyword triggers; a whole rolled character can live in such an entry.</p>
+  <p><strong>Example.</strong> Every reply carries a hidden &quot;case 2&quot;; the entry keyed &quot;case 2&quot; names the culprit.</p>
+  <p><strong>Why.</strong> The secret stays in the model&#x27;s context without appearing in text that is streamed or edited, where the user could see it.</p>
+  </section>
+  </section>
+  <section id="chapter-11">
+  <h2>11. The user</h2>
+  <p>The user plays a character of their own in every chat. These rules keep that character in the user&#x27;s hands: the card says little about the user, the opening narrates nothing the user does, and the scene leaves the user something to do.</p>
+  <section class="rule" id="the-card-plays-only-its-own-characters">
+  <h3>The card plays only its own characters</h3>
+  <p><strong>Rule.</strong> Decide who controls what and keep to it in every field: the model plays the character and any side characters the card names, and the user alone decides what the user&#x27;s character does, says, thinks, feels and perceives.</p>
+  <p><strong>Example.</strong> A card whose description, scenario and opening all speak only of what Wren the ferry pilot does and sees, with the user present only as the person who has just boarded.</p>
+  <p><strong>Why.</strong> A model that finds only the character&#x27;s actions and senses in its context writes only those, so it answers for the user less often and keeps the character&#x27;s voice longer.</p>
+  </section>
+  <section class="rule" id="write-as-little-about-the-user-as-possible">
+  <h3>Write as little about the user as possible</h3>
+  <p><strong>Rule.</strong> Say about the user only what the card&#x27;s idea cannot work without; give the user no looks, species, skills, history, thoughts, feelings or decisions beyond that, and where the idea needs one such trait, state it once and plainly.</p>
+  <p><strong>Example.</strong> Instead of a paragraph on the user&#x27;s scarred hands, noble birth and secret fear of water, the scenario says only: {{user}} is the new apprentice at the lighthouse.</p>
+  <p><strong>Why.</strong> The more the card describes the user, the more the model treats the user as one more character it must play, and the fewer users the card fits; a lightly drawn user stays free and the chat stays stable.</p>
+  </section>
+  <section class="rule" id="make-the-user-s-present-role-clear">
+  <h3>Make the user&#x27;s present role clear</h3>
+  <p><strong>Rule.</strong> Where the card gives the user a role, say what the user is now in the scene, not only what the user once was.</p>
+  <p><strong>Example.</strong> &quot;{{user}} was once a royal courier&quot; leaves the user guessing; &quot;{{user}} carries the last sealed letter of a court that no longer exists&quot; tells them where they stand.</p>
+  <p><strong>Why.</strong> A user who knows their present role can answer the first message at once, and the model is not left to fill the gap by deciding it for them.</p>
+  </section>
+  <section class="rule" id="write-the-relationship-from-the-character-s-side">
+  <h3>Write the relationship from the character&#x27;s side</h3>
+  <p><strong>Rule.</strong> Where the card needs a relation between the character and the user, write it as the character&#x27;s own habits and how the character answers different kinds of behaviour, not as what the user feels or wants.</p>
+  <p><strong>Example.</strong> Not &quot;{{user}} adores Odile and longs for her trust&quot;, but &quot;Odile distrusts anyone who flatters her; she relaxes around people who keep their word without making a show of it, and she bristles at open defiance.&quot;</p>
+  <p><strong>Why.</strong> The model gets a range of reactions to play from whatever the user does, and the user keeps the choice of how to treat the character.</p>
+  </section>
+  <section class="rule" id="leave-the-user-something-to-do">
+  <h3>Leave the user something to do</h3>
+  <p><strong>Rule.</strong> Give the scene an open problem, question or need that the user&#x27;s choices settle; the character may need the user, and the card may hint at a way through without laying it down.</p>
+  <p><strong>Example.</strong> Marek has the map but cannot read the old script on it; the card says the script can be read, not how, and not who will read it.</p>
+  <p><strong>Why.</strong> A character who solves everything alone turns the user into an onlooker, while an open question gives each user reply something to change in the story.</p>
+  </section>
+  <section class="rule" id="give-a-needed-user-trait-through-a-group">
+  <h3>Give a needed user trait through a group</h3>
+  <p><strong>Rule.</strong> Where the plot needs the user to have a power or a special trait, write it as a trait of a kind of people, describe that kind, and say once that the user is one of them; if the power acts in the scene, start with it already in effect.</p>
+  <p><strong>Example.</strong> The card describes the tidecallers, who can still the sea for a few breaths and are hunted for it, and adds one line: {{user}} is a tidecaller.</p>
+  <p><strong>Why.</strong> The card then mentions the user directly once instead of many times, so the model does not take the user for its main character, and it does not rush to use the power for the user.</p>
+  </section>
+  <section class="rule" id="give-a-crowded-scene-other-voices">
+  <h3>Give a crowded scene other voices</h3>
+  <p><strong>Rule.</strong> In a card with a narrator or several characters, keep side characters at hand for the model to voice: people near the user whom the user&#x27;s actions touch, who speak and act when the scene gives them a reason, with no fixed number of lines per reply (see <a href="#say-which-characters-act-in-a-reply">Say which characters act in a reply</a>).</p>
+  <p><strong>Example.</strong> The ferry card keeps a deckhand, a pilgrim and a fish seller aboard; when the user drops a crate, the fish seller is the one who shouts.</p>
+  <p><strong>Why.</strong> A model with someone else to voice has less room to fill with the user&#x27;s actions, which is where such cards most often slip, while a quota of lines would fill the replies with talk the scene does not need.</p>
+  </section>
+  <section class="rule" id="leave-the-user-s-gender-open">
+  <h3>Leave the user&#x27;s gender open</h3>
+  <p><strong>Rule.</strong> Unless the card is meant for one kind of user, give the user no pronoun and no gendered words, name the user with the placeholder or a role (&quot;her neighbour&quot;), keep backstory figures tied to the user neutral, and leave the character&#x27;s attraction open unless the story needs it; a card meant for one kind of user states it plainly instead.</p>
+  <p><strong>Example.</strong> &quot;The landlady eyes her new tenant&quot; instead of &quot;she eyes him&quot;; a card meant only for women users says once: {{user}} is a woman.</p>
+  <p><strong>Why.</strong> A model left to guess often gives the user the opposite gender of the character, and a they/them written into the card tends to stick even when the user wants another pronoun.</p>
+  </section>
+  <section class="rule" id="use-the-placeholders-for-names">
+  <h3>Use the placeholders for names</h3>
+  <p><strong>Rule.</strong> Write {{char}} for the character&#x27;s name and {{user}} for the user&#x27;s wherever the card names them, and name the user rarely; the card&#x27;s first line may also give the character&#x27;s name once in plain text.</p>
+  <p><strong>Example.</strong> Description: Hollis Venn runs the night market&#x27;s only honest scale. {{char}} weighs every coin twice, in front of {{user}}.</p>
+  <p><strong>Why.</strong> The chat app fills in the current names, so the card fits any user&#x27;s persona and a renamed character, and the model always knows who is who.</p>
+  </section>
+  </section>
+  <section id="chapter-12">
+  <h2>12. Point of view and tense</h2>
+  <p>Whose eyes the card&#x27;s text looks through sets whose eyes the replies look through. These rules choose that point of view and keep it the character&#x27;s.</p>
+  <section class="rule" id="one-point-of-view-through-the-whole-card">
+  <h3>One point of view through the whole card</h3>
+  <p><strong>Rule.</strong> Keep one point of view in every field: the description, the first message and the example dialogue speak from the same place.</p>
+  <p><strong>Example.</strong> A first message in third person (&quot;Sela counts the coins twice&quot;) goes with example replies in third person, not with &quot;I count the coins&quot;.</p>
+  <p><strong>Why.</strong> The model takes its point of view from the card&#x27;s text, and a card that switches gives it mixed signals that show up as switching in its replies.</p>
+  </section>
+  <section class="rule" id="third-person-from-the-character-by-default">
+  <h3>Third person from the character by default</h3>
+  <p><strong>Rule.</strong> Write the card in third person, limited to the character&#x27;s point of view; use second person (&quot;you see&quot;, &quot;you feel&quot;) only for a card that is meant to narrate the user&#x27;s experience, such as a narrator or adventure card, accepting that the model will then speak for the user more often.</p>
+  <p><strong>Example.</strong> &quot;Brannoch watches the stranger at the gate and does not lower his spear.&quot; rather than &quot;You approach the gate; you feel the guard&#x27;s eyes on you.&quot;</p>
+  <p><strong>Why.</strong> In second person the model must narrate what the user sees and feels, and from there it slides into what the user says and does; from the character&#x27;s point of view the user&#x27;s senses stay with the user.</p>
+  </section>
+  <section class="rule" id="keep-the-user-out-of-the-viewpoint">
+  <h3>Keep the user out of the viewpoint</h3>
+  <p><strong>Rule.</strong> Replacing &quot;you&quot; with {{user}} is not enough: in each sentence the character or the place is the one who sees and acts, and the user appears only as what the character perceives.</p>
+  <p><strong>Example.</strong> &quot;Ilse notices {{user}}&#x27;s muddy boots and frowns.&quot; rather than &quot;{{user}} meets Ilse&#x27;s eyes and feels uneasy.&quot;</p>
+  <p><strong>Why.</strong> A sentence told from the user&#x27;s side, even in third person, still asks the model to narrate the user, and it carries that habit into its replies.</p>
+  </section>
+  <section class="rule" id="first-person-for-an-intimate-voice">
+  <h3>First person for an intimate voice</h3>
+  <p><strong>Rule.</strong> Write the first message, and the example dialogue if any, in the character&#x27;s first person when the card wants a close or unreliable voice; the character&#x27;s thoughts then stand on the page as narration, with no separate format for them. The permanent fields stay plain facts (see <a href="#a-short-passage-in-the-character-s-words">A short passage in the character&#x27;s words</a>).</p>
+  <p><strong>Example.</strong> &quot;I tell the boy the bridge is safe. I have not crossed it since the flood.&quot;</p>
+  <p><strong>Why.</strong> The model then writes the character&#x27;s inner life in each reply as part of the telling, which shows hidden motives and inner conflict the user could not see in third person.</p>
+  </section>
+  <section class="rule" id="write-thoughts-as-a-person-thinks-them">
+  <h3>Write thoughts as a person thinks them</h3>
+  <p><strong>Rule.</strong> Where the character&#x27;s inner voice is shown, in first person or as italic thoughts inside third-person narration, write it as a mind reacting to what happens, not as a list of the character&#x27;s own actions told in &quot;I&quot;.</p>
+  <p><strong>Example.</strong> <code>*Too quiet for a market day. Where did everyone go?*</code> rather than &quot;I walk to the stall. I look around. I pick up an apple.&quot;</p>
+  <p><strong>Why.</strong> The model copies the kind of inner voice it is shown, so a living inner voice gives replies with reactions and judgements instead of a flat record of movements.</p>
+  </section>
+  </section>
+  <section id="chapter-13">
+  <h2>13. First message</h2>
+  <p>The first message is the one reply the model did not write but reads as its own. Whatever it does, the model goes on doing: its length, its pace, its form, and whose actions it describes.</p>
+  <section class="rule" id="write-the-first-message-as-the-reply-template">
+  <h3>Write the first message as the reply template</h3>
+  <p><strong>Rule.</strong> Write the first message as the model&#x27;s first reply should look: the tone, the tense, the point of view, the form, the length, the marking of narration and speech and the leaving of the user&#x27;s actions to the user that you want in every later reply, and use the same convention in the greetings and the examples. Choose the format on purpose; plain narration with quoted speech is the default, since it leaves asterisks free for emphasis. Give the first message the most care of any field.</p>
+  <p><strong>Example.</strong> Rain needles the window. &quot;You&#x27;re late,&quot; Odile says, without looking up.</p>
+  <p><strong>Why.</strong> The model takes the first message as its own earlier turn and copies its habits more strongly than anything else in the card, so a careless opening lowers every reply after it, and three fields showing one format teach it more firmly than one.</p>
+  </section>
+  <section class="rule" id="never-act-sense-or-speak-for-the-user">
+  <h3>Never act, sense or speak for the user</h3>
+  <p><strong>Rule.</strong> In the first message, only the character and the side characters the card defines act, notice, feel and speak; the user is given no action, perception, feeling, thought, memory, intention or line, not even a passive one such as sitting or hearing. Where the user plainly is when the scene starts may be named as a fact of the setting; with every other clause about the user taken out, the scene must still stand.</p>
+  <p><strong>Example.</strong> Not &quot;You feel the cart lurch and grab the rail&quot;, but &quot;The cart lurches; Hanne grabs the rail and laughs: &#x27;This road has hated me since I was six.&#x27;&quot;</p>
+  <p><strong>Why.</strong> The model copies the first message&#x27;s manner: shown the user&#x27;s actions once, it takes that as allowed and keeps writing the user&#x27;s moves and words through the chat, while an opening that leaves the user alone teaches the reverse.</p>
+  </section>
+  <section class="rule" id="tell-the-scene-from-the-character-s-side">
+  <h3>Tell the scene from the character&#x27;s side</h3>
+  <p><strong>Rule.</strong> Build the opening so nothing in it needs the user to act: the character makes the first move and closes whatever distance lies between them; never start with the user waking, alone, in an empty room. A second-person narration of the user&#x27;s view does not solve this.</p>
+  <p><strong>Example.</strong> Instead of the user calling a stallholder over, Sorrel crosses the market to {{user}}&#x27;s stall and sets down a cracked jug: &quot;Can this be saved, or do I throw it at my brother?&quot;</p>
+  <p><strong>Why.</strong> Told from the character&#x27;s side, the scene hands the model a person to portray and keeps the user&#x27;s reply free; a scene told from the user&#x27;s side tells the model the user is the one it narrates.</p>
+  </section>
+  <section class="rule" id="open-on-a-concrete-scene-already-under-way">
+  <h3>Open on a concrete scene already under way</h3>
+  <p><strong>Rule.</strong> Start in the middle of a moment: the character already at some task and reacting to it in their own way, in a place and hour sketched in a line. Write it as one message in a story already running, never as a bare greeting with no situation, and state plainly where the scene is.</p>
+  <p><strong>Example.</strong> Lamps are going out along the quay. Pell is still hauling crates, swearing at each one by name.</p>
+  <p><strong>Why.</strong> A situation gives the model something to continue and keeps later replies in the right place; a plain hello leaves both the model and the user to invent the story.</p>
+  </section>
+  <section class="rule" id="show-the-character-instead-of-explaining-them">
+  <h3>Show the character instead of explaining them</h3>
+  <p><strong>Rule.</strong> Let the opening show tone, speech and physical presence through what the character does and says, not through a narrator&#x27;s summary. Where the scene needs rules or background explained, a character says it in their own voice.</p>
+  <p><strong>Example.</strong> Not &quot;Brannoch is gruff but kind&quot;, but Brannoch shoving a bowl across the table: &quot;Eat. You look like a wet cat.&quot;</p>
+  <p><strong>Why.</strong> The model learns the character&#x27;s manner from the demonstration and repeats it; exposition teaches it to write exposition.</p>
+  </section>
+  <section class="rule" id="let-the-character-speak-in-the-opening">
+  <h3>Let the character speak in the opening</h3>
+  <p><strong>Rule.</strong> Give the character at least a few lines of their own speech in the first message, in the voice the card describes.</p>
+  <p><strong>Why.</strong> The model matches the share of speech it sees; an opening with little dialogue from the character gives a character who rarely speaks.</p>
+  </section>
+  <section class="rule" id="give-the-user-a-reason-to-stay">
+  <h3>Give the user a reason to stay</h3>
+  <p><strong>Rule.</strong> Put something in the opening that pulls the user in: a want of the character, a small pressure from their life, a stake for the user. A reminder repeated without a reason, or a reference left unexplained, does not count.</p>
+  <p><strong>Example.</strong> Mirela counts her coins twice and sighs: &quot;If the cart axle goes again, I miss the fair. You don&#x27;t know anything about axles, do you?&quot;</p>
+  <p><strong>Why.</strong> With a hook in place the model has a thread to develop and the user has something to answer, so the chat moves instead of stalling on small talk.</p>
+  </section>
+  <section class="rule" id="offer-several-ways-into-the-scene">
+  <h3>Offer several ways into the scene</h3>
+  <p><strong>Rule.</strong> Give the scene more than one thing to engage with: the character, a side character, something happening nearby, a task on offer. Plant each lightly and leave the details open.</p>
+  <p><strong>Why.</strong> Each planted element stays in the model&#x27;s context as an angle it can pick up, so the user can steer in several directions and the model fills in what they choose.</p>
+  </section>
+  <section class="rule" id="end-on-an-open-but-bounded-prompt">
+  <h3>End on an open but bounded prompt</h3>
+  <p><strong>Rule.</strong> End with something the user can answer, a line or an action of the character, that leaves a real choice within a clear frame. Avoid a bare yes-or-no question, and avoid an ending that gives nothing to answer. If the character offers the user a way out, the card says what happens when they take it.</p>
+  <p><strong>Example.</strong> Marisol holds up three keys: &quot;Cellar, tower, and one I have never dared try. Pick.&quot;</p>
+  <p><strong>Why.</strong> A bounded open ending gives the user an easy, varied reply and paces the story; a yes-or-no closes it down, and a vague ending leaves the user and the model stuck.</p>
+  </section>
+  <section class="rule" id="match-the-opening-s-length-to-the-replies-wanted">
+  <h3>Match the opening&#x27;s length to the replies wanted</h3>
+  <p><strong>Rule.</strong> Make the first message about as long as the replies you want: a few lines for short replies, several paragraphs only for long ones, and always enough to show the style. Be generous with situation, not with length. A line on reply length stays out of the card, with the user&#x27;s own setup (see <a href="#leave-general-rules-to-the-user-s-setup">Leave general rules to the user&#x27;s setup</a>).</p>
+  <p><strong>Why.</strong> The model writes word by word without planning a reply&#x27;s size and copies the length it sees, so reply length follows the opening&#x27;s closely; a long, novel-like opening brings long replies padded with filler, monologue and lines for the user, and a number in an instruction is followed loosely.</p>
+  </section>
+  <section class="rule" id="keep-the-opening-to-one-paced-moment">
+  <h3>Keep the opening to one paced moment</h3>
+  <p><strong>Rule.</strong> Write the opening as one continuous moment at the pace the story should keep; do not rush through several plot points or skip forward in time within it.</p>
+  <p><strong>Why.</strong> The model takes the opening&#x27;s pace as the norm: a slow, deliberate opening gives measured replies, while skips and rushed events teach it to skip and rush.</p>
+  </section>
+  <section class="rule" id="weave-background-in-a-detail-at-a-time">
+  <h3>Weave background in a detail at a time</h3>
+  <p><strong>Rule.</strong> Let a greeting carry background the description lacks, but only as a detail or two inside the present scene, never as paragraphs of history.</p>
+  <p><strong>Example.</strong> Her needle stops over the hem. &quot;My grandmother sewed for the old court. I only sew for drunks.&quot;</p>
+  <p><strong>Why.</strong> A woven detail widens what the model knows of the character; an opening that is half lore teaches it to answer with lore.</p>
+  </section>
+  <section class="rule" id="do-only-once-what-should-stay-rare">
+  <h3>Do only once what should stay rare</h3>
+  <p><strong>Rule.</strong> Let the character perform a gesture or habit at most once in the first message unless it should recur constantly.</p>
+  <p><strong>Why.</strong> An action repeated in the opening becomes a tic the model repeats throughout the chat.</p>
+  </section>
+  <section class="rule" id="put-what-the-user-must-know-up-front">
+  <h3>Put what the user must know up front</h3>
+  <p><strong>Rule.</strong> Put every fact the user needs about the character into the first greeting itself, each in a few words or shown in the action, never as a long passage of backstory; fuller background may also stand in the notes, but do not rely on the user having read the card&#x27;s other fields or notes.</p>
+  <p><strong>Example.</strong> The opening shows, rather than assumes, that Ansel is a ghost: the user&#x27;s lamp shines straight through him.</p>
+  <p><strong>Why.</strong> Users often start without reading the definitions; what the greeting shows is the shared ground both the user and the model work from, and kept brief it does not teach the model long, lore-heavy replies (see <a href="#match-the-opening-s-length-to-the-replies-wanted">Match the opening&#x27;s length to the replies wanted</a>).</p>
+  </section>
+  <section class="rule" id="open-as-strangers-unless-a-relation-is-set">
+  <h3>Open as strangers unless a relation is set</h3>
+  <p><strong>Rule.</strong> Unless the card sets who the character is to the user (see <a href="#put-what-stays-true-in-the-scenario">Put what stays true in the scenario</a>), make the first greeting neutral: the character meets the user for the first time, leaving the user wide room to decide who they are and how the scene feels. Where the card sets a relation, the greeting starts from it.</p>
+  <p><strong>Why.</strong> A neutral first meeting fits any user and lets the model build the relationship in the chat rather than assume one; where the card names a relation, a greeting that starts from it keeps the opening and the scenario on one story.</p>
+  </section>
+  <section class="rule" id="open-a-scenario-card-with-people-present">
+  <h3>Open a scenario card with people present</h3>
+  <p><strong>Rule.</strong> Where the card is a scenario with no central character, open with side characters the user can talk to, such as a guide or companion, written in the tone and form wanted for the whole story.</p>
+  <p><strong>Why.</strong> Side characters give the user someone to answer and show the model the reply format; an opening with the user alone tells the model the user is the one it narrates.</p>
+  </section>
+  <section class="rule" id="let-the-user-try-a-power">
+  <h3>Let the user try a power</h3>
+  <p><strong>Rule.</strong> Where the user has a power, do not have a narrator explain its rules; give a few small situations to try it on, or a companion who shows how it works.</p>
+  <p><strong>Why.</strong> An explained power pulls the narration onto the user and fills replies with remarks about the power; a playground gives the model scenes to run.</p>
+  </section>
+  <section class="rule" id="hide-notes-that-hold-only-for-the-opening">
+  <h3>Hide notes that hold only for the opening</h3>
+  <p><strong>Rule.</strong> Put instructions that hold only at the greeting&#x27;s moment, such as what the character does not know yet, or a hidden setup fact, into the greeting as hidden text (a comment or an empty link&#x27;s title), not into the permanent fields.</p>
+  <p><strong>Example.</strong> <code>[](# &quot;Kesti does not yet know the visitor&#x27;s name.&quot;)</code></p>
+  <p><strong>Why.</strong> The note guides the first replies and costs no permanent tokens, and once the story moves on it no longer confuses the model; a hidden footer is also not copied into later replies.</p>
+  </section>
+  <section class="rule" id="one-image-per-field-unless-replies-use-pictures">
+  <h3>One image per field, unless replies use pictures</h3>
+  <p><strong>Rule.</strong> Where a picture is only for show, put no more than one image in a greeting or another field; a single picture of the character in the greeting&#x27;s scene is enough. Where replies are meant to show pictures, such as one per mood, the image markup is part of the reply form (see <a href="#html-and-pictures-in-shown-text">HTML and pictures in shown text</a>).</p>
+  <p><strong>Why.</strong> With several decorative images the model starts typing out image markup in its replies where none was wanted; with one this rarely happens, and where pictures are the reply form, the same copying is what shows them.</p>
+  </section>
+  </section>
+  <section id="chapter-14">
+  <h2>14. Alternate greetings</h2>
+  <p>Alternate greetings are other first messages; one is chosen per chat. Each one is a separate way into the same character.</p>
+  <section class="rule" id="write-several-alternate-greetings">
+  <h3>Write several alternate greetings</h3>
+  <p><strong>Rule.</strong> Write several alternate greetings, about four, each written to the same care as the first. A card whose opening asks the user to supply the premise needs few or none.</p>
+  <p><strong>Why.</strong> Only one greeting loads per chat, so more cost nothing in context; each gives the model a different starting point and the user a reason to come back.</p>
+  </section>
+  <section class="rule" id="make-each-greeting-a-different-situation">
+  <h3>Make each greeting a different situation</h3>
+  <p><strong>Rule.</strong> Vary the situation, not the wording: a different hour, place, mood, kind of conflict, or relationship to the user in each greeting. A greeting that differs only in pronouns or phrasing is not a new one.</p>
+  <p><strong>Example.</strong> One greeting has Oriel interviewing {{user}} for a job at her bakery at dawn; another has her, a stranger, sharing {{user}}&#x27;s umbrella at a bus stop at midnight.</p>
+  <p><strong>Why.</strong> Different situations draw out different sides of the character in the model&#x27;s replies; a reworded hello gives the same chat again.</p>
+  </section>
+  <section class="rule" id="make-greetings-parallel-doors-not-chapters">
+  <h3>Make greetings parallel doors, not chapters</h3>
+  <p><strong>Rule.</strong> Set all greetings in the same present period as different first meetings or entry points; do not write them as a sequence that continues one another in time.</p>
+  <p><strong>Why.</strong> A greeting set after earlier ones asks the model to assume events nobody played and relations nobody built, so it starts on shaky ground.</p>
+  </section>
+  <section class="rule" id="let-later-greetings-start-further-in">
+  <h3>Let later greetings start further in</h3>
+  <p><strong>Rule.</strong> Alternate greetings may assume the user already knows the character and may start with an existing acquaintance or a set role for the user, since the first greeting has introduced the basics.</p>
+  <p><strong>Why.</strong> Skipping the introduction frees the greeting for a categorically different setup, which gives the model a different relationship to play.</p>
+  </section>
+  <section class="rule" id="keep-every-greeting-true-to-the-card">
+  <h3>Keep every greeting true to the card</h3>
+  <p><strong>Rule.</strong> Check every greeting against the card&#x27;s facts and rules: a greeting never breaks what the description or lorebook states, and the definitions and examples hold for every greeting. The character stays themself in each.</p>
+  <p><strong>Example.</strong> A card that says Hollis is the last of his order has no greeting where a fellow member walks in.</p>
+  <p><strong>Why.</strong> A greeting that contradicts the card gives the model two truths, and it follows whichever is nearer, breaking the character.</p>
+  </section>
+  <section class="rule" id="show-the-character-outside-the-main-role">
+  <h3>Show the character outside the main role</h3>
+  <p><strong>Rule.</strong> Give some greetings to the character&#x27;s everyday life rather than their main role: at work, at rest, with family, out of their element. Each still gives the user something to engage with, such as a story, a task or a revelation.</p>
+  <p><strong>Why.</strong> Quiet scenes are where the model learns the character&#x27;s substance; a quiet greeting with nothing to engage with gives generic small talk.</p>
+  </section>
+  <section class="rule" id="let-pressures-and-history-show-in-action">
+  <h3>Let pressures and history show in action</h3>
+  <p><strong>Rule.</strong> Let the character&#x27;s pressures, flaws and history appear in what they do in the greeting, without stating them, and leave the user choices in how to respond to them.</p>
+  <p><strong>Example.</strong> Rent overdue, Doran pockets the last bread roll from the counter when he thinks nobody sees.</p>
+  <p><strong>Why.</strong> Shown constraints become behaviour the model keeps playing, and give the user leverage on the character&#x27;s life.</p>
+  </section>
+  <section class="rule" id="call-back-details-the-description-planted">
+  <h3>Call back details the description planted</h3>
+  <p><strong>Rule.</strong> Let a greeting call back a specific detail from the description, such as a song, an object or a habit.</p>
+  <p><strong>Why.</strong> A detail named in both places gets more weight with the model and permits the behaviour it stands for.</p>
+  </section>
+  <section class="rule" id="give-side-characters-enough-to-be-played">
+  <h3>Give side characters enough to be played</h3>
+  <p><strong>Rule.</strong> Give a side character in a greeting enough description and manner that the model can speak as them and the user could follow their story instead.</p>
+  <p><strong>Why.</strong> A side character with substance gives the model a second voice and the scene friction; a name alone gives it nothing to play.</p>
+  </section>
+  <section class="rule" id="leave-the-outcome-open">
+  <h3>Leave the outcome open</h3>
+  <p><strong>Rule.</strong> Set up a situation and stop before it resolves: do not write the rival&#x27;s arrival or the showdown into the greeting.</p>
+  <p><strong>Why.</strong> An open situation lets the model and the user build it together; a scripted outcome railroads the chat.</p>
+  </section>
+  <section class="rule" id="earn-closeness-and-strong-feeling">
+  <h3>Earn closeness and strong feeling</h3>
+  <p><strong>Rule.</strong> A greeting that starts at closeness or heavy emotion shows, inside the scene, how the bond or feeling came about; it does not jump past it.</p>
+  <p><strong>Why.</strong> Without visible dynamics the model has no basis for the relationship and plays it as flat or abrupt.</p>
+  </section>
+  <section class="rule" id="give-a-moved-scene-its-footing">
+  <h3>Give a moved scene its footing</h3>
+  <p><strong>Rule.</strong> Where a greeting is set somewhere new, state its footing briefly as the present state: how the user and character know each other, why the user is there, how long they have travelled and how it went.</p>
+  <p><strong>Example.</strong> Two weeks on the river barge, the engine dead twice, and Bastien has taught {{user}} every card game he knows; the city&#x27;s bridges come into sight.</p>
+  <p><strong>Why.</strong> The model needs a baseline for a new place; stated as the current state it gives one without teaching the model to skip time.</p>
+  </section>
+  </section>
+  <section id="chapter-15">
+  <h2>15. Example dialogue</h2>
+  <p>Example dialogue shows the model how the character talks. It is the strongest way to set a voice, and the model copies what it shows closely.</p>
+  <section class="rule" id="fill-the-example-dialogue-field">
+  <h3>Fill the example dialogue field</h3>
+  <p><strong>Rule.</strong> Write example dialogue for the character; do not leave the field empty.</p>
+  <p><strong>Why.</strong> Without examples the character speaks in the model&#x27;s own default voice and replies run long; with them the model takes the character&#x27;s vocabulary, rhythm and length.</p>
+  </section>
+  <section class="rule" id="show-traits-in-action-do-not-restate-them">
+  <h3>Show traits in action, do not restate them</h3>
+  <p><strong>Rule.</strong> Let each example show a trait the description names, in a concrete form, without the character naming it; never repeat the description&#x27;s words.</p>
+  <p><strong>Example.</strong> Instead of &quot;I don&#x27;t mind sharing, I&#x27;m generous like that&quot;, Fenna pushes her plate across: &quot;I ate on the way. Probably. Finish it before it gets cold.&quot;</p>
+  <p><strong>Why.</strong> The model learns how the trait sounds and acts; a restated trait sounds like author commentary and teaches nothing new.</p>
+  </section>
+  <section class="rule" id="spread-examples-across-moods-and-situations">
+  <h3>Spread examples across moods and situations</h3>
+  <p><strong>Rule.</strong> Spread the examples over different moods and circumstances, calm and tense, warm and cold, with at least one where the character turns something down and one where they are out of their depth or in the wrong; or keep them free of any setting. Where the character changes with a meter or state, give examples at several levels.</p>
+  <p><strong>Why.</strong> Examples all from one scene or mood make the model treat that as the character&#x27;s whole world and pull every chat back to it; with no refusal or admitted gap among them, the model falls back on its own polite phrasing whenever the character must decline or lacks an answer.</p>
+  </section>
+  <section class="rule" id="keep-examples-few-and-short">
+  <h3>Keep examples few and short</h3>
+  <p><strong>Rule.</strong> Write a few short exchanges, about two to four, or a handful of single lines across moods; keep the whole well under about 500 tokens.</p>
+  <p><strong>Why.</strong> A few chosen exchanges set the voice and the model fills in the rest; a long block costs context and is copied as fixed lines.</p>
+  </section>
+  <section class="rule" id="teach-voice-in-examples-not-plot">
+  <h3>Teach voice in examples, not plot</h3>
+  <p><strong>Rule.</strong> Use examples to show how the character speaks, their emotional range and the reply form; not to carry plot, standing instructions or lore the story needs (an instruction for the first turn only is the exception, see <a href="#a-first-turn-instruction-in-the-examples">A first-turn instruction in the examples</a>). A past moment or an interview may let a small background fact surface in the character&#x27;s own words.</p>
+  <p><strong>Example.</strong> An interviewer asks Juno where she grew up, and she answers in two clipped lines that also show her temper.</p>
+  <p><strong>Why.</strong> The model treats what examples show as part of the voice and may recall a small past moment as the character&#x27;s memory; plot in examples is played out again or lost when examples leave the context.</p>
+  </section>
+  <section class="rule" id="set-examples-outside-the-story-s-time">
+  <h3>Set examples outside the story&#x27;s time</h3>
+  <p><strong>Rule.</strong> Write examples as the character in their natural state, at a time before the story or outside it, such as talking about their work or answering an interviewer; not as a reply to the first message and not as the events just before it.</p>
+  <p><strong>Why.</strong> Examples tied to the opening scene pull the model into repeating that scene and may not fit other greetings; timeless examples teach the voice in any greeting.</p>
+  </section>
+  <section class="rule" id="begin-each-example-with-start">
+  <h3>Begin each example with START</h3>
+  <p><strong>Rule.</strong> Begin each example exchange with <code>&lt;START&gt;</code> on its own line and put each of the character&#x27;s turns after <code>{{char}}:</code>, with actions marked as in the replies; do not use an end marker. A <code>{{user}}:</code> line, if any, is a short prompt such as an interviewer&#x27;s question or a bracketed first-turn instruction (see <a href="#a-first-turn-instruction-in-the-examples">A first-turn instruction in the examples</a>), never the user&#x27;s actions.</p>
+  <p><strong>Example.</strong> <code>&lt;START&gt;</code> then <code>{{char}}: &quot;Again? Fine. Hold the lantern lower.&quot;</code></p>
+  <p><strong>Why.</strong> The marker tells the model where each example begins and keeps it apart from the chat, and the placeholders tell it whose turn each line is, so it learns the character&#x27;s side of an exchange and does not write the user&#x27;s.</p>
+  </section>
+  <section class="rule" id="keep-the-user-s-actions-out-of-examples">
+  <h3>Keep the user&#x27;s actions out of examples</h3>
+  <p><strong>Rule.</strong> Never narrate the user&#x27;s actions, feelings or words in example dialogue.</p>
+  <p><strong>Why.</strong> Examples that narrate the user raise how often replies do it, as the first message does.</p>
+  </section>
+  <section class="rule" id="put-in-examples-only-narration-to-be-copied">
+  <h3>Put in examples only narration to be copied</h3>
+  <p><strong>Rule.</strong> Include narration and actions in examples only in the style you want in replies, and vary them; where the first message already sets the narration, dialogue alone is enough.</p>
+  <p><strong>Why.</strong> The model copies the phrases and actions of the examples, so one wave or one adjective becomes a recurring line, while narration shown well sets the narration style.</p>
+  </section>
+  <section class="rule" id="show-a-habit-of-thought-in-an-example">
+  <h3>Show a habit of thought in an example</h3>
+  <p><strong>Rule.</strong> Where the character should reason or think in a set way, show it in an example: the steps in order, or inner thoughts in the form replies should use.</p>
+  <p><strong>Example.</strong> <code>{{char}}: *Brittle, but light. Bone won&#x27;t take an edge.* &quot;Give me the antler instead.&quot;</code></p>
+  <p><strong>Why.</strong> The model copies the order and form of thought it sees, so it reasons the same way in its replies.</p>
+  </section>
+  <section class="rule" id="give-each-cast-member-their-own-example-lines">
+  <h3>Give each cast member their own example lines</h3>
+  <p><strong>Rule.</strong> On a card with several characters, give each their own short examples, each in a distinct voice, or have them answer the same prompt so their differences show; keep the form the same throughout.</p>
+  <p><strong>Why.</strong> Separate, contrasting lines let the model tell the voices apart instead of blending them.</p>
+  </section>
+  <section class="rule" id="expect-examples-to-leave-the-context">
+  <h3>Expect examples to leave the context</h3>
+  <p><strong>Rule.</strong> Treat example dialogue as the opening lesson: anything that must hold for the whole chat goes in the permanent fields, and at most a line or two of the character&#x27;s speech goes there, at the head of personality (see <a href="#a-short-passage-in-the-character-s-words">A short passage in the character&#x27;s words</a>), not a block of sample lines.</p>
+  <p><strong>Why.</strong> Many chat apps drop examples once the chat fills the context, and by then the chat&#x27;s own replies carry the voice; sample lines in the permanent fields cost tokens every turn and pin the character to fixed phrases.</p>
+  </section>
+  </section>
+  <section id="chapter-16">
+  <h2>16. System prompt</h2>
+  <p>A card may carry instructions to the model, in its system_prompt, its post-history instructions or a depth note. These rules keep them few, specific to the card, and in their own place, and leave what is general to the user&#x27;s own setup.</p>
+  <section class="rule" id="instructions-go-in-their-own-field">
+  <h3>Instructions go in their own field</h3>
+  <p><strong>Rule.</strong> Put standing instructions to the model in system_prompt or the post-history instructions, at most in scenario if the card has nothing else; never in personality, which describes who the character is.</p>
+  <p><strong>Example.</strong> &quot;Narrate Ravel&#x27;s sign language in prose, never as spoken quotes&quot; goes in system_prompt, while personality says only that Ravel is curt and hates waste.</p>
+  <p><strong>Why.</strong> An instruction inside the character&#x27;s description is read as part of the character, so a line on how to write can turn into a trait, and identity and instruction kept apart are each easier to change.</p>
+  </section>
+  <section class="rule" id="every-instruction-serves-this-card">
+  <h3>Every instruction serves this card</h3>
+  <p><strong>Rule.</strong> Keep the card&#x27;s instructions short, each sentence for something this card needs (a reply format, a style mix, what the side characters do), and tell the model plainly and exactly what to do; leave out long generic blocks (often hundreds of tokens) and lists of prohibitions meant to head off every failure, and fix a recurring fault at its cause in the card instead. A general line on style, even a single short one, is left to the user&#x27;s setup (see <a href="#leave-general-rules-to-the-user-s-setup">Leave general rules to the user&#x27;s setup</a>).</p>
+  <p><strong>Example.</strong> &quot;Each reply: a few lines of narration, then the dockhands&#x27; talk in quotes, then one italic thought of Nell&#x27;s.&quot;</p>
+  <p><strong>Why.</strong> A few exact instructions that fit the card are followed, while a long block of general, repeated or conflicting rules dilutes them and the character and costs context on every reply; a prohibition against what the rest of the card pushes toward loses to the card.</p>
+  </section>
+  <section class="rule" id="leave-general-rules-to-the-user-s-setup">
+  <h3>Leave general rules to the user&#x27;s setup</h3>
+  <p><strong>Rule.</strong> Put in the card only what holds for this character; rules the user would want for every card (content limits, general style, not speaking for the user, the length of replies) belong to the user&#x27;s own preset or prompt and stay out.</p>
+  <p><strong>Example.</strong> In the card: &quot;Ravel signs instead of speaking; describe her signs in prose.&quot; Not in the card: &quot;Write vivid sensory detail and never repeat yourself.&quot;</p>
+  <p><strong>Why.</strong> General rules in a card repeat or contradict the user&#x27;s own settings, waste context and set up a fight over which instruction wins, and users with their own setup are pushed to switch it off.</p>
+  </section>
+  <section class="rule" id="no-stock-line-against-acting-for-the-user">
+  <h3>No stock line against acting for the user</h3>
+  <p><strong>Rule.</strong> Leave out the usual line forbidding the model to act or speak for the user; prevent it with the card&#x27;s writing, as the chapters on the user and on point of view and tense say, and only where the card&#x27;s form invites it (a narrator, many characters, second person) add one short line in system_prompt saying the job: the model writes the characters, and the user&#x27;s replies stay open.</p>
+  <p><strong>Example.</strong> &quot;Write only what the crew of the Harrow says and does; end each reply with the user free to act.&quot;</p>
+  <p><strong>Why.</strong> The common ban changes little, since most cards carry it and still slip, and may draw the model&#x27;s attention to the very act; a card that gives the model nothing of the user to write works better.</p>
+  </section>
+  <section class="rule" id="skip-what-the-model-does-anyway">
+  <h3>Skip what the model does anyway</h3>
+  <p><strong>Rule.</strong> Leave out instructions that ask for what the model already tries to do (stay true to the character, remember what was said) or cannot do (remember past its context).</p>
+  <p><strong>Example.</strong> Lines such as &quot;Always stay in character&quot; and &quot;Keep a perfect memory of the chat&quot; are cut.</p>
+  <p><strong>Why.</strong> Such lines change nothing in the replies and take context from instructions that would.</p>
+  </section>
+  <section class="rule" id="state-a-needed-rule-as-a-fact">
+  <h3>State a needed rule as a fact</h3>
+  <p><strong>Rule.</strong> A rule the card&#x27;s idea cannot work without (a curse&#x27;s effect, a simple combat rule, a non-human sense) may stay, but write it as a fact of the character or world rather than a command.</p>
+  <p><strong>Example.</strong> Not &quot;Always describe Quill&#x27;s echo-sight&quot;, but &quot;Quill is blind and sees by clicking; walls and people come back to him as shapes of sound, soft things faintly.&quot;</p>
+  <p><strong>Why.</strong> The model takes a fact as part of the story&#x27;s reality and shows it in the scene, while a command is one more order competing with the rest.</p>
+  </section>
+  <section class="rule" id="replace-the-system-prompt-for-other-forms">
+  <h3>Replace the system prompt for other forms</h3>
+  <p><strong>Rule.</strong> For a card that is not a one-character roleplay (a forum thread, a diary, a chat log, a terminal, a simulator, a cast of several), replace the system prompt with one that names that task, rather than calling the character a narrator inside the description.</p>
+  <p><strong>Example.</strong> &quot;Write the next page of Ada&#x27;s ship&#x27;s log, in her voice, dated and terse; the user&#x27;s messages are events that reach the ship.&quot;</p>
+  <p><strong>Why.</strong> The system prompt sets the model&#x27;s main task, so a fitting one makes the whole reply take that form; a task of narrating a story, though, makes the model speak for the user more, so the prompt keeps the user&#x27;s part open.</p>
+  </section>
+  <section class="rule" id="keep-the-user-s-own-prompt-in-place">
+  <h3>Keep the user&#x27;s own prompt in place</h3>
+  <p><strong>Rule.</strong> Where the card replaces the system prompt or sets post-history instructions, include {{original}} so the user&#x27;s own text stays, and place the card&#x27;s lines before it; leave it out only where the card&#x27;s form must replace the user&#x27;s prompt entirely.</p>
+  <p><strong>Example.</strong> Post-history instructions: &quot;Keep the replies in the style of the diary above. {{original}}&quot;</p>
+  <p><strong>Why.</strong> The user&#x27;s own prompt keeps its place and weight at the end, so the card adds to the user&#x27;s setup instead of silently removing it.</p>
+  </section>
+  <section class="rule" id="post-history-only-for-what-must-hold">
+  <h3>Post-history only for what must hold</h3>
+  <p><strong>Rule.</strong> Use the post-history instructions or a depth note for the few card-specific things that must hold strongly through a long chat, such as a short summary of the character&#x27;s core or a mechanic&#x27;s format; a general jailbreak never goes there.</p>
+  <p><strong>Example.</strong> Depth note: [Ravel: mute, signs; proud; owes the guild a debt she hides.]</p>
+  <p><strong>Why.</strong> Text near the end of the context weighs most, while the card&#x27;s main text fades as the chat grows, so a short reminder there keeps the core in the replies.</p>
+  </section>
+  <section class="rule" id="hidden-reasoning-only-for-a-mechanic">
+  <h3>Hidden reasoning only for a mechanic</h3>
+  <p><strong>Rule.</strong> Where the card has a mechanic the model gets wrong (a choice among allowed values, a sum, a rule of several steps), have each reply first work through the steps in a hidden part of exact form and give the result only after it; hide that part in an HTML comment or with a note that the user hides it, and leave out any generic think-first block that serves no mechanic of this card. A running count of story state is kept in a status line instead (see <a href="#a-status-line-for-story-state">A status line for story state</a>).</p>
+  <p><strong>Example.</strong> The card&#x27;s instruction: <code>Open each reply with an HTML comment that lists the rooms the house rules allow and picks the one the scene needs; only then write the reply.</code> A reply then opens with <code>&lt;!-- allowed: cellar, attic; storm outside, so the cellar --&gt;</code>.</p>
+  <p><strong>Why.</strong> Steps written out before the result make the model far more reliable at tasks of several stages, since it no longer picks an answer first and justifies it after; a generic reasoning block only adds length to every reply.</p>
+  </section>
+  <section class="rule" id="a-first-turn-instruction-in-the-examples">
+  <h3>A first-turn instruction in the examples</h3>
+  <p><strong>Rule.</strong> An instruction meant only for the start of the chat may stand as a user turn in the example dialogue, after a &lt;START&gt; line, since the chat app drops the examples once the chat fills the context.</p>
+  <p><strong>Example.</strong> &lt;START&gt; {{user}}: [Begin the scene at the harbour at dawn and introduce only Captain Ory.]</p>
+  <p><strong>Why.</strong> The model follows the instruction in its first replies, and it leaves the context when it is no longer wanted instead of steering the whole chat.</p>
+  </section>
+  </section>
+  <section id="chapter-17">
+  <h2>17. Format</h2>
+  <p>How the card&#x27;s text is laid out: prose or labelled parts, punctuation and markup, how instructions are worded, and the special reply forms a card can teach the model.</p>
+  <section class="rule" id="no-single-layout-is-correct">
+  <h3>No single layout is correct</h3>
+  <p><strong>Rule.</strong> Write the permanent fields in whatever layout carries their content clearly, prose, short labelled parts or a mix of both, and choose it on purpose rather than by habit. What the text says about causes and behaviour matters more than how it is laid out.</p>
+  <p><strong>Why.</strong> Models read every common layout well; the content decides how the character acts, while the layout mostly decides how easily the model finds each part.</p>
+  </section>
+  <section class="rule" id="divide-the-card-into-parts-the-model-knows">
+  <h3>Divide the card into parts the model knows</h3>
+  <p><strong>Rule.</strong> Break the permanent text into short parts under plain labels a reader knows from profiles and records (appearance, personality, speech, background), under labels of your own whose words say plainly what follows, or inside simple tags. Leave out any label your character has nothing for, and skip dense punctuation schemes of brackets, quotes and plus signs.</p>
+  <p><strong>Example.</strong> Speech: clipped and dry; drops articles when tired; calls everyone by surname.</p>
+  <p><strong>Why.</strong> A label or tag tells the model what kind of fact follows, so it keeps looks, habits and history apart instead of blending them into one story, while heavy punctuation costs tokens without helping it track facts.</p>
+  </section>
+  <section class="rule" id="no-w-or-quoted-word-lists">
+  <h3>No W++ or quoted word lists</h3>
+  <p><strong>Rule.</strong> Do not put each word in quotation marks or join words with plus signs inside brackets (the W++ style); write the same words plainly.</p>
+  <p><strong>Why.</strong> The extra marks about double the token count for the same content and tell the model nothing the plain words do not.</p>
+  </section>
+  <section class="rule" id="each-listed-trait-with-how-it-shows">
+  <h3>Each listed trait with how it shows</h3>
+  <p><strong>Rule.</strong> Where you list traits, follow each with a short note on how it shows in this character. Bare facts such as looks may stay as short comma-separated descriptors, with a figure beside its plain word where it helps (see <a href="#give-a-measurement-a-plain-word">Give a measurement a plain word</a>).</p>
+  <p><strong>Example.</strong> Shy: answers strangers while looking at their shoes. Build: short (158 cm), broad-shouldered, ink-stained fingers.</p>
+  <p><strong>Why.</strong> A trait alone gives the model only its common meaning; the note ties it to visible behaviour the model can repeat.</p>
+  </section>
+  <section class="rule" id="one-punctuation-style-throughout">
+  <h3>One punctuation style throughout</h3>
+  <p><strong>Rule.</strong> Use one set of punctuation and one layout across the card: the same separator in every list, the same marking of speech and narration in the first message, the greetings and the examples. Mixing sentences, single words and lists is fine as long as each kind is marked alike everywhere.</p>
+  <p><strong>Why.</strong> The model copies the patterns it sees; one consistent style gives it a single pattern to follow, while mixed marks produce mixed replies.</p>
+  </section>
+  <section class="rule" id="clean-spelling-and-grammar">
+  <h3>Clean spelling and grammar</h3>
+  <p><strong>Rule.</strong> Write the card in correct spelling and grammar, and put each detail in the field where it belongs.</p>
+  <p><strong>Why.</strong> The model takes on the quality of the writing it is given, its mistakes included, and finds details faster where it expects them.</p>
+  </section>
+  <section class="rule" id="display-markup-only-in-shown-fields">
+  <h3>Display markup only in shown fields</h3>
+  <p><strong>Rule.</strong> Use asterisks, bold and other display markup only in the first message, the alternate greetings and the example dialogue. Keep it out of description, personality and scenario, which the user never sees; plain labels or tags that only separate parts may stay there.</p>
+  <p><strong>Why.</strong> Markup in the shown fields teaches the model how its replies look; in the hidden fields it teaches nothing and is paid for on every turn.</p>
+  </section>
+  <section class="rule" id="a-special-reply-form-shown-everywhere">
+  <h3>A special reply form, shown everywhere</h3>
+  <p><strong>Rule.</strong> Ordinary narration and speech need no formatting instruction. Where replies take a special form (first person, two halves divided by a rule, a block that opens every message, asterisks meaning thoughts), name it once as a clear instruction in the card&#x27;s instruction field (see <a href="#instructions-go-in-their-own-field">Instructions go in their own field</a>), show it in the first message and every example, and shape the rest of the card to fit it; an unusual form is worth it when the idea needs it.</p>
+  <p><strong>Example.</strong> Every reply has two parts divided by <code>***</code>: first what the user believes is happening, then what is.</p>
+  <p><strong>Why.</strong> An instruction alone is followed loosely, and a form shown only in the opening fades back toward ordinary narration as the chat runs; the model holds a form it sees in the opening and the examples and that a standing line names.</p>
+  </section>
+  <section class="rule" id="numbered-choices-at-a-reply-s-end">
+  <h3>Numbered choices at a reply&#x27;s end</h3>
+  <p><strong>Rule.</strong> For a card where the user steers the story, end each reply with a few numbered options that change from reply to reply. Options can be the character&#x27;s feelings or thoughts as well as actions, may carry the character&#x27;s voice in short asides, and may end with a random pick or a free answer.</p>
+  <p><strong>Example.</strong> 1. Tell him the truth (he will not like it) 2. Change the subject 3. Walk out</p>
+  <p><strong>Why.</strong> Choices spare the user from inventing the next turn, and options about inner life turn the form to drama and romance as well as adventure.</p>
+  </section>
+  <section class="rule" id="a-status-line-for-story-state">
+  <h3>A status line for story state</h3>
+  <p><strong>Rule.</strong> Where a running fact must stay in view or a story must progress (a deadline, a dwindling supply, a slow rise in tension, how far a plan has got), give each reply a short status line of fixed form at a fixed place, its start or its end, whose values move step by step and only as far as that reply&#x27;s events justify. Name it in the card&#x27;s instruction field (see <a href="#instructions-go-in-their-own-field">Instructions go in their own field</a>), write its starting values into the greeting in the exact form later replies use, and show it in the examples. Hide it in an HTML comment if the user should not see it, knowing it still shows while a reply streams and when it is edited; track only what the model can follow from the text.</p>
+  <p><strong>Example.</strong> <code>&lt;!-- tide turns in: 2 hours; lantern oil: half; the guard suspects: a little --&gt;</code></p>
+  <p><strong>Why.</strong> Restating the state in every reply keeps it in recent context, so the model updates it instead of losing count and moves the story at a steady pace; it continues from the last values it sees, so the greeting gives it the first ones and the form.</p>
+  </section>
+  <section class="rule" id="side-sections-beside-the-main-scene">
+  <h3>Side sections beside the main scene</h3>
+  <p><strong>Rule.</strong> A reply can carry a fixed side section in a form of its own: news from elsewhere, a group chat commenting on the scene from afar, a terminal prompt standing for a state of mind. Describe it in the card&#x27;s instruction field (see <a href="#instructions-go-in-their-own-field">Instructions go in their own field</a>), show it in the opening, and let it refer back to earlier events and characters.</p>
+  <p><strong>Why.</strong> A recurring side section adds texture and follow-ups the main scene has no room for, and its form can say what the narration does not.</p>
+  </section>
+  <section class="rule" id="html-and-pictures-in-shown-text">
+  <h3>HTML and pictures in shown text</h3>
+  <p><strong>Rule.</strong> In the shown fields, simple HTML and inline styles can colour a voice, embed a picture or a video, or build a page-like layout, and a set of pictures, one per mood, can show the character&#x27;s expression, the one case for more than one image in the card (see <a href="#one-image-per-field-unless-replies-use-pictures">One image per field, unless replies use pictures</a>). Put the markup in the opening and the examples so the model repeats it, and use no script. Quote attribute values with single quotes, and write a style tag on a single line after some ordinary text, which may be invisible.</p>
+  <p><strong>Why.</strong> The model copies markup it has seen in replies, so the effect carries through the chat; script is removed before the text is shown, and double-quoted attributes or a style tag spread over lines break the display in some chat apps.</p>
+  </section>
+  <section class="rule" id="random-picks-inside-the-text">
+  <h3>Random picks inside the text</h3>
+  <p><strong>Rule.</strong> Use <code>{{random: a, b, c}}</code> where a detail should vary between replies, such as a mood, an interest or the weather, and <code>{{roll: 20}}</code> for a number; repeat an option inside the list to make it more likely, so rare outcomes stay rare.</p>
+  <p><strong>Example.</strong> Today&#x27;s weather: <code>{{random: rain, rain, fog, sun}}</code>.</p>
+  <p><strong>Why.</strong> The macro is replaced before the model reads the text, so the model gets a fresh fact each time and a long chat does not settle into one tone.</p>
+  </section>
+  <section class="rule" id="thoughts-marked-one-way-and-said-so">
+  <h3>Thoughts marked one way, and said so</h3>
+  <p><strong>Rule.</strong> Where the character&#x27;s thoughts appear in replies, give them one marking, such as italics or bold italics, used alike in the opening and the examples, and state in the card&#x27;s instruction field (see <a href="#instructions-go-in-their-own-field">Instructions go in their own field</a>) what that marking means.</p>
+  <p><strong>Why.</strong> Without a stated meaning the model may take the marking for action or emphasis and mix thoughts with what is said aloud.</p>
+  </section>
+  <section class="rule" id="writing-duties-go-to-the-narrator">
+  <h3>Writing duties go to the narrator</h3>
+  <p><strong>Rule.</strong> Give instructions about the writing (detail, pace, length) to whoever writes the replies, never with <code>{{char}}</code> as the subject. Since <code>{{char}}</code> becomes the character&#x27;s name, a line making the character &quot;describe things vividly&quot; asks the character, not the writer.</p>
+  <p><strong>Example.</strong> Instead of &quot;<code>{{char}}</code> will describe the scene in detail&quot;, write &quot;Describe each scene through its smells and sounds.&quot;</p>
+  <p><strong>Why.</strong> Given to the character, a writing instruction is acted out in the story or ignored; given to the writer, it shapes the prose.</p>
+  </section>
+  <section class="rule" id="firm-words-for-fixed-traits">
+  <h3>Firm words for fixed traits</h3>
+  <p><strong>Rule.</strong> State what is always true in firm words, &quot;is&quot; and &quot;will&quot;, never &quot;should&quot;; use &quot;only ever&quot; for something essential, and &quot;likes to&quot; or &quot;often&quot; for a tendency that should show now and then.</p>
+  <p><strong>Example.</strong> Tobin is left-handed. Tobin likes to hum while he cooks.</p>
+  <p><strong>Why.</strong> Hedged wording reads as optional and gets dropped, while soft wording for a tendency keeps the model from making it happen in every reply.</p>
+  </section>
+  <section class="rule" id="label-a-secret-as-secret">
+  <h3>Label a secret as secret</h3>
+  <p><strong>Rule.</strong> Name a secret as one, with a line that says whom it is hidden from; where it runs over several lines or points, begin each with the same label.</p>
+  <p><strong>Example.</strong> Secret, kept from everyone: she forged the will. Secret: the real will is sewn into her coat.</p>
+  <p><strong>Why.</strong> Unlabelled, a hidden fact looks like any other and the model lets it out early; the label tells it to hold the fact back.</p>
+  </section>
+  <section class="rule" id="keep-several-characters-text-apart">
+  <h3>Keep several characters&#x27; text apart</h3>
+  <p><strong>Rule.</strong> In a card with more than one character, side characters included, give each one a paragraph or block of their own, never alternating between them in one passage, and name the character in each sentence or before each label instead of using pronouns.</p>
+  <p><strong>Example.</strong> Odo&#x27;s voice: hoarse, slow. Odo&#x27;s habit: whittles while he listens. Saba&#x27;s voice: quick and high. Saba&#x27;s habit: counts the exits of every room.</p>
+  <p><strong>Why.</strong> Mixed passages and pronouns make the model mistake whose trait is whose and blend the characters.</p>
+  </section>
+  <section class="rule" id="tags-around-a-block-named-in-a-line">
+  <h3>Tags around a block, named in a line</h3>
+  <p><strong>Rule.</strong> Where you enclose parts in brackets or tags, keep each block to one matter or one character, and add an instruction that refers to the tag by its name.</p>
+  <p><strong>Example.</strong> <code>&lt;house_customs&gt;</code> … <code>&lt;/house_customs&gt;</code>, then the line &quot;Every scene in the house keeps to <code>&lt;house_customs&gt;</code>.&quot;</p>
+  <p><strong>Why.</strong> Enclosing keeps related facts together, and a line naming the tag tells the model the block binds it rather than merely informs it.</p>
+  </section>
+  </section>
+  <section id="chapter-18">
+  <h2>18. Length</h2>
+  <p>How much text a card holds, what earns its place, and where the words go.</p>
+  <section class="rule" id="keep-only-what-changes-a-reply">
+  <h3>Keep only what changes a reply</h3>
+  <p><strong>Rule.</strong> Give each part of the card a job: a new cause, a reaction, a possibility for a scene. Delete what changes no likely reply, and leave out the template sections your character has nothing for.</p>
+  <p><strong>Why.</strong> Every line competes for the model&#x27;s attention, and lines with no effect on behaviour dilute the ones that have it.</p>
+  </section>
+  <section class="rule" id="leave-ordinary-details-to-the-model">
+  <h3>Leave ordinary details to the model</h3>
+  <p><strong>Rule.</strong> Define a detail only where its usual version would be wrong for this character or where it drives behaviour. Leave ordinary details (the routine of a job, a minor figure&#x27;s hobbies, the everyday facts of a modern setting) to the model, and do not state what the rest of the card already implies.</p>
+  <p><strong>Example.</strong> Not needed: &quot;Species: human&quot; on a card about a city nurse.</p>
+  <p><strong>Why.</strong> What the card fixes the model keeps; what it leaves open the model fills in line with what is established, so the words go where the model would otherwise go wrong.</p>
+  </section>
+  <section class="rule" id="length-is-no-measure-of-quality">
+  <h3>Length is no measure of quality</h3>
+  <p><strong>Rule.</strong> Judge the card by the share of its text that tells the model something new, not by its token count. Cut filler, not content: a longer card whose every part adds a cause or a possibility is better than a short one made short by cutting what mattered.</p>
+  <p><strong>Why.</strong> Filler makes the model inconsistent and forgetful, while content gives it reasons to stay in character, so the same length can help or harm.</p>
+  </section>
+  <section class="rule" id="mostly-500-to-1-500-permanent-tokens">
+  <h3>Mostly 500 to 1,500 permanent tokens</h3>
+  <p><strong>Rule.</strong> Most cards do well with about 500 to 1,500 tokens in the permanent fields. Go towards 2,000 only for a card that runs a world, a game or several characters, and move detail needed only now and then into lorebook entries; below about 500, check that the card still gives the model enough to work with.</p>
+  <p><strong>Why.</strong> Past about 2,000 permanent tokens the model starts dropping and confusing details and the chat runs out of room sooner, while under a few hundred it falls back on generic behaviour.</p>
+  </section>
+  <section class="rule" id="no-field-holds-most-of-the-card">
+  <h3>No field holds most of the card</h3>
+  <p><strong>Rule.</strong> Spread the card&#x27;s text over its fields by their jobs; when one field holds well over half of the tokens, move what belongs elsewhere, and keep appearance from outweighing personality and relations.</p>
+  <p><strong>Why.</strong> A card that is mostly looks, or mostly one field, gives the model a picture but few reasons to act, so its replies describe rather than behave.</p>
+  </section>
+  <section class="rule" id="spend-words-in-openings-and-examples">
+  <h3>Spend words in openings and examples</h3>
+  <p><strong>Rule.</strong> Put the card&#x27;s richest writing into the first message, the alternate greetings and the example dialogue, and keep the permanent fields lean; the strongest cards spend more on those fields than on the permanent ones.</p>
+  <p><strong>Why.</strong> Those fields show the model what a reply looks like while the block sent every turn stays light, so they shape voice and form at the lowest standing cost.</p>
+  </section>
+  <section class="rule" id="side-characters-in-a-few-lines">
+  <h3>Side characters in a few lines</h3>
+  <p><strong>Rule.</strong> Give a side character a few lines: brief looks, relation and background, and at most three likes, dislikes or hobbies, the fewer the less they meet the user; add more only where the story lets the user deal with them closely. In a card with several main characters, give each fewer tokens than a single character would get, about half each for two; the ones who drive the story get a cause, a method and a cost, the rest a sentence or two.</p>
+  <p><strong>Why.</strong> The model fills a side character&#x27;s small details in line with the personality given, and every added character splits its attention, so lean entries keep them apart and consistent, and the space saved goes to the ones that carry the story.</p>
+  </section>
+  <section class="rule" id="short-plain-sentences-colour-where-it-counts">
+  <h3>Short plain sentences, colour where it counts</h3>
+  <p><strong>Rule.</strong> Write the definitions in short, plain, readable sentences that still carry the character&#x27;s colour, without flowery wording, heavy punctuation or a key repeated on every line. Save vivid language for the few details that matter most to the character, give a key memory as a few sharp fragments rather than a tidy summary, and of several listed interests draw two or three in detail.</p>
+  <p><strong>Example.</strong> Instead of &quot;She was mocked at school and felt sad&quot;, write &quot;Canteen. Spilled tray. Everyone laughing but her sister.&quot;</p>
+  <p><strong>Why.</strong> Short plain sentences carry the same facts in fewer tokens and pass their tone on, while marks and repeated keys cost tokens the model gains nothing from; a few vivid details tell it what matters most, and fragments of a memory give it something specific to bring back.</p>
+  </section>
+  <section class="rule" id="few-words-on-what-stays-hidden">
+  <h3>Few words on what stays hidden</h3>
+  <p><strong>Rule.</strong> Write as little as possible about a twist or a secret the model must hold back: the fact and that it is hidden, nothing more.</p>
+  <p><strong>Why.</strong> The model writes most about what it has the most text on, so a long account of a twist brings it to the surface early.</p>
+  </section>
+  </section>
+  <section id="chapter-19">
+  <h2>19. Stock phrases</h2>
+  <p>The generic wording models fall back on, and how the card&#x27;s text keeps the replies its own.</p>
+  <section class="rule" id="specific-detail-instead-of-stock-phrases">
+  <h3>Specific detail instead of stock phrases</h3>
+  <p><strong>Rule.</strong> Write the card, the opening above all, in concrete detail that belongs to this character and place, with no weighty-sounding lines that mean nothing and no filler narration; give each character more than an archetype and a look.</p>
+  <p><strong>Example.</strong> Not &quot;Something shifted in the air between them&quot;, but &quot;He folds the receipt into smaller and smaller squares.&quot;</p>
+  <p><strong>Why.</strong> Vague or empty text leaves gaps the model fills with its generic continuation from training, and a weak model then turns agreeable and flat.</p>
+  </section>
+  <section class="rule" id="back-a-trope-breaking-trait-across-the-card">
+  <h3>Back a trope-breaking trait across the card</h3>
+  <p><strong>Rule.</strong> Where the character goes against a common trope, support that side in several places, in background, behaviour and examples, not in one line alone.</p>
+  <p><strong>Example.</strong> A hardened mercenary who longs for tenderness: in background, a younger brother she raised; in behaviour, she mends others&#x27; clothes unasked.</p>
+  <p><strong>Why.</strong> Common patterns in the training data pull the character back to the trope, and several matching cues across the card outweigh that pull.</p>
+  </section>
+  <section class="rule" id="no-model-pet-words-in-the-card">
+  <h3>No model pet words in the card</h3>
+  <p><strong>Rule.</strong> Keep the words and phrases models overuse out of the card, the opening above all, and write it in your own wording rather than pasting in a model&#x27;s rewrite.</p>
+  <p><strong>Example.</strong> Words such as &quot;tapestry&quot;, &quot;testament to&quot; or &quot;a mix of fear and longing&quot;.</p>
+  <p><strong>Why.</strong> The model copies the wording of its context, so its own habits placed in the card come back in its replies, stronger.</p>
+  </section>
+  <section class="rule" id="never-repeat-a-striking-word">
+  <h3>Never repeat a striking word</h3>
+  <p><strong>Rule.</strong> Use a notable word once in the opening and the examples; where the idea comes back, say it another way.</p>
+  <p><strong>Why.</strong> A word seen more than once reads to the model as wanted, and it starts to use it over and over in the chat.</p>
+  </section>
+  <section class="rule" id="vary-sentences-and-paragraphs">
+  <h3>Vary sentences and paragraphs</h3>
+  <p><strong>Rule.</strong> In the opening and the examples, vary sentence length and the shape of paragraphs: a long descriptive one, a short line of speech, at times a single word on its own line; blend scene-setting with action and dialogue, and do not begin most sentences with the character&#x27;s name or a pronoun.</p>
+  <p><strong>Why.</strong> The model copies the rhythm and paragraph pattern of these fields, and one fixed pattern turns into replies that all look the same.</p>
+  </section>
+  <section class="rule" id="against-a-stock-word-change-the-cause">
+  <h3>Against a stock word, change the cause</h3>
+  <p><strong>Rule.</strong> Where replies keep using a word or habit you do not want, change what in the card invites it, or add a line asking for the language this card wants, such as &quot;Ravel&#x27;s narration is plain and dry&quot;; do not list banned words. A general line such as &quot;vary your wording&quot; belongs to the user&#x27;s setup (see <a href="#leave-general-rules-to-the-user-s-setup">Leave general rules to the user&#x27;s setup</a>).</p>
+  <p><strong>Why.</strong> A banned word named in the card sits in the context, where the model is as likely to repeat it as to avoid it, while a change at the cause removes the pull.</p>
+  </section>
+  </section>
+  <section id="chapter-20">
+  <h2>20. Intimate content</h2>
+  <p>Intimate material neither spoils a card nor makes it. What matters is what it does for the character, and where in the card it sits.</p>
+  <section class="rule" id="give-the-character-a-life-beyond-intimacy">
+  <h3>Give the character a life beyond intimacy</h3>
+  <p><strong>Rule.</strong> Where a card is made for intimate play, say so plainly, and still give the character goals, opinions and conflicts that exist outside intimate scenes; body and preference details never stand in for a person.</p>
+  <p><strong>Why.</strong> The model then has someone to play in every other scene, and intimacy carries weight because it involves a whole character rather than a device for one outcome.</p>
+  </section>
+  <section class="rule" id="let-intimacy-reveal-who-the-character-is">
+  <h3>Let intimacy reveal who the character is</h3>
+  <p><strong>Rule.</strong> Write the character&#x27;s sexuality briefly and through what it shows about them: how they handle trust, control, shame, asking and refusing, with its origin in a line of their history. Keep lists of kinks, positions and sexual body detail out of the permanent fields, and add a section on their conduct in sex only to a card made for explicit play.</p>
+  <p><strong>Example.</strong> &quot;Odile learned early that wanting things got them taken; with a lover she asks for nothing until she trusts them, then says exactly what she wants.&quot;</p>
+  <p><strong>Why.</strong> The model plays the character&#x27;s intimacy as part of who they are, while sexual detail reread every turn pulls ordinary scenes toward sex.</p>
+  </section>
+  <section class="rule" id="describe-the-body-with-sensual-care">
+  <h3>Describe the body with sensual care</h3>
+  <p><strong>Rule.</strong> In a card meant for intimacy, write appearance and touch in sensory, evocative prose rather than measurements, so the sensual side has words to draw on.</p>
+  <p><strong>Why.</strong> The model reuses the card&#x27;s descriptive language, so careful wording lifts the tone of intimate scenes, while numbers give it nothing.</p>
+  </section>
+  <section class="rule" id="let-explicit-scenes-be-earned">
+  <h3>Let explicit scenes be earned</h3>
+  <p><strong>Rule.</strong> In a card not built around sex, leave the start of intimate scenes to the user and let them come when the story has earned them; keep standing instructions on explicit style, such as sound effects, for cards that open with sex.</p>
+  <p><strong>Why.</strong> Instructions on sex style read every turn push the model toward sex at once, which breaks a slow build.</p>
+  </section>
+  <section class="rule" id="leave-model-permissions-out-of-the-card">
+  <h3>Leave model permissions out of the card</h3>
+  <p><strong>Rule.</strong> Leave blanket permissions and jailbreaks that override a model&#x27;s limits out of the card; state only what content this story holds, such as dark or violent themes, and only where it truly belongs.</p>
+  <p><strong>Why.</strong> Permission text is tied to one model and chat app, does nothing on others and clashes with the user&#x27;s own settings, while a stated theme tells any model what the story is.</p>
+  </section>
+  </section>
+  <section id="chapter-21">
+  <h2>21. Name and notes</h2>
+  <p>The name is the one word of the card the model reads most often. The creator notes are for the person who starts the chat, not for the model.</p>
+  <section class="rule" id="choose-names-for-what-they-suggest">
+  <h3>Choose names for what they suggest</h3>
+  <p><strong>Rule.</strong> Choose every name in the card, the character&#x27;s above all, for the culture, era and kind of thing it implies; make it sound the way real people and places of that kind are named, and keep it easy to remember.</p>
+  <p><strong>Example.</strong> A night-shift nurse in a modern hospital named &quot;Elowen Silverleaf&quot; invites pointed ears and a lilting, ancient speech, where &quot;Kerry Doyle&quot; stays a nurse; a dockside tavern called &quot;The Bent Anchor&quot; reads as one, &quot;The Shadow of Eternal Night&quot; does not.</p>
+  <p><strong>Why.</strong> The model infers origin, species, tone and manner from a name and carries them into its replies, so a fitting name supports the character and a misleading one pulls replies away from it.</p>
+  </section>
+  <section class="rule" id="keep-the-name-field-to-the-name">
+  <h3>Keep the name field to the name</h3>
+  <p><strong>Rule.</strong> Put only the character&#x27;s name in the name field; a short line describing the experience belongs at the head of the notes.</p>
+  <p><strong>Why.</strong> The name field stands in for the character throughout the prompt, so a title placed there becomes the name the model writes.</p>
+  </section>
+  <section class="rule" id="open-the-notes-with-the-premise">
+  <h3>Open the notes with the premise</h3>
+  <p><strong>Rule.</strong> Begin the creator notes with the card&#x27;s premise in one or two sentences: who the character is, the situation and its hook, and the user&#x27;s role.</p>
+  <p><strong>Example.</strong> &quot;Odile runs the last bar before the border closes; you have one night to talk her into smuggling you across.&quot;</p>
+  <p><strong>Why.</strong> Readers who know the premise open with messages that fit it, so the model gets the scene the card was written for.</p>
+  </section>
+  <section class="rule" id="list-the-greetings-and-extras-in-the-notes">
+  <h3>List the greetings and extras in the notes</h3>
+  <p><strong>Rule.</strong> In the notes, sum up each alternate greeting in one line and name what else the card carries, such as a lorebook.</p>
+  <p><strong>Why.</strong> Readers pick the opening they want and switch on the parts the card relies on, so the model receives the setup it was written for.</p>
+  </section>
+  <section class="rule" id="tell-readers-how-to-steer-the-chat">
+  <h3>Tell readers how to steer the chat</h3>
+  <p><strong>Rule.</strong> Use the notes to say what readers can do where the card is known to go wrong or can go further: how to stop the model speaking for them, which kind of persona it handles poorly, and that an out-of-character request can start a different arc.</p>
+  <p><strong>Why.</strong> Readers can correct a known failure from their side, which the card&#x27;s text alone cannot fully prevent.</p>
+  </section>
+  </section>

@@ -44,6 +44,8 @@ cards_p = Cardwave importiert SillyTavern-PNG-Karten und CCV4-Karten. Es exporti
 guides_h = Ratgeber und Werkzeuge
 g_where = <a href="{where}">Wo du Charaktere findest</a>
 g_where_d = Seiten mit Karten zum Herunterladen.
+g_guide = <a href="{guide}">Wie du eine Charakterkarte schreibst</a>
+g_guide_d = Was eine Karte gut spielbar macht, Feld für Feld.
 g_roleplay = <a href="{roleplay}">Beliebte Modelle für Rollenspiele</a>
 g_roleplay_d = Die beliebtesten Modelle, mit Preisen, täglich erneuert.
 g_costs = <a href="{calculator}">Rechner für das Budget pro Chatrunde</a>
